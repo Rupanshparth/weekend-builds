@@ -1,0 +1,30 @@
+{
+ "C08-028": {
+  "label": "job_request",
+  "reason": "Requests a quote for installing a tankless water heater."
+ },
+ "C08-026": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C08-030": {
+  "label": "job_request",
+  "reason": "Requests a callback about a malfunctioning AC."
+ },
+ "C08-031": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C08-024": {
+  "label": "not_a_lead",
+  "reason": "Wrong number; caller was trying to reach a pharmacy."
+ },
+ "C08-029": {
+  "label": "status_question",
+  "reason": "Asks when a part for an existing job will arrive."
+ },
+ "C08-027": {
+  "label": "job_request",
+  "reason": "Requests a quote for installing a ductless mini-split."
+ }
+}

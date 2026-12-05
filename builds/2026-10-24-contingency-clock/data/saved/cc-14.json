@@ -1,0 +1,71 @@
+{
+ "doc": "cc-14.pdf",
+ "acceptance_date": "2026-11-18",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs) November 18, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-25",
+   "deadline_time": "17:00",
+   "counting_rule": "5 business days after acceptance (Wed Nov 18)",
+   "explanation": "Business day 5 after acceptance. Skipped: Sat Nov 21, Sun Nov 22. A plain 5-day count would give Mon Nov 23.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than five (5) business days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 5,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-01",
+   "deadline_time": "17:00",
+   "counting_rule": "8 business days after acceptance (Wed Nov 18)",
+   "explanation": "Business day 8 after acceptance. Skipped: Sat Nov 21, Sun Nov 22, Thu Nov 26 (Thanksgiving Day), Sat Nov 28, Sun Nov 29. A plain 8-day count would give Thu Nov 26.",
+   "quote": "4.2 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within eight (8) business days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 8,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "appraisal",
+   "event": "appraisal",
+   "label": "Appraisal contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-02",
+   "deadline_time": "17:00",
+   "counting_rule": "14 calendar days after acceptance (Wed Nov 18)",
+   "explanation": "Day 14 after acceptance. Lands on a business day.",
+   "quote": "Buyer shall give written notice of any appraisal shortfall within fourteen (14) calendar days after the Date of Acceptance.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 14,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 510,
+  "cost_usd": 0.022334
+ },
+ "latency_s": 10.390061541984323,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.022334
+}

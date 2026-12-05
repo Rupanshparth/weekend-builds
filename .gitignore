@@ -1,0 +1,44 @@
+# Only the builds listed here are published. Older builds stay local until they are checked and added.
+builds/*
+!builds/2026-10-24-contingency-clock/
+!builds/2026-12-03-lead-leak-audit/
+!builds/2026-12-03-pi-intake-screener/
+!builds/2026-12-03-nameplate-to-quote/
+
+# Post / content files (kept out of the public repo)
+MODEL_NOTES.md
+MODEL_NOTES*.md
+BRIEF.md
+POST.md
+NEXT_BUILD.md
+PLAYTEST.md
+LEARNINGS.md
+BROKE.md
+roi.md
+cards/
+drafts/
+*.mp4
+*.mov
+*.webm
+
+# Secrets, caches, local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+*token*
+.venv/
+**/.venv
+_video/
+poster.png
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+!builds/2026-12-03-lead-leak-audit/data/logs/
+.DS_Store
+.vscode/
+node_modules/

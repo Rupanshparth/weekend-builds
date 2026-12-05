@@ -1,0 +1,38 @@
+{
+ "hook": "A quote from the homeowner's photo of their AC",
+ "hook_sub": "Photo-to-quote step for agencies with HVAC clients",
+ "footage": "_video/raw.mp4",
+ "footage_start": 0.0,
+ "footage_end": 10.6,
+ "captions": [
+  [
+   1.6,
+   5.4,
+   "Model number read, size decoded in code"
+  ],
+  [
+   5.4,
+   10.6,
+   "Can't read it? It asks for a clearer photo"
+  ]
+ ],
+ "results": [
+  [
+   "11 / 11",
+   "real plate photos right, 3 runs"
+  ],
+  [
+   "0 / 171",
+   "wrong sizes quoted"
+  ],
+  [
+   "$0.003",
+   "per photo"
+  ]
+ ],
+ "data_line": "11 real public photos + 30 test and 16 stress plates, GPT-6.2 Sol. Footage: test plates.",
+ "breaks": "Blur a plate enough and it stops reading it.",
+ "breaks_sub": "It asked for a clearer photo every time instead of guessing a digit.",
+ "end": "White-label for agencies",
+ "end_sub": "2-week fixed build  \u00b7  Parth"
+}

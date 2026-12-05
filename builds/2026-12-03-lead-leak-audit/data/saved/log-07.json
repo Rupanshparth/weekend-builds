@@ -1,0 +1,34 @@
+{
+ "C07-024": {
+  "label": "job_request",
+  "reason": "Wants a heating repair visit for a rental unit."
+ },
+ "C07-023": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that shut off."
+ },
+ "C07-026": {
+  "label": "job_request",
+  "reason": "Requests urgent help with a leaking water heater."
+ },
+ "C07-019": {
+  "label": "status_question",
+  "reason": "Reports a drill left behind after a service visit."
+ },
+ "C07-021": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that shut off."
+ },
+ "C07-025": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat."
+ },
+ "C07-020": {
+  "label": "job_request",
+  "reason": "Asks for a ductless mini-split installation quote."
+ },
+ "C07-022": {
+  "label": "job_request",
+  "reason": "Asks for a tankless water heater installation quote."
+ }
+}

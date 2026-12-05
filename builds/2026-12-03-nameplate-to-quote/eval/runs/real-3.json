@@ -1,0 +1,409 @@
+[
+  {
+    "id": "real-01",
+    "category": "real_no_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002464,
+      "input_tokens": 742,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 2.951910667004995
+  },
+  {
+    "id": "real-02",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0023899999999999998,
+      "input_tokens": 460,
+      "output_tokens": 147
+    },
+    "error": null,
+    "latency_s": 3.587834792007925
+  },
+  {
+    "id": "real-03",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.006304000000000001,
+      "input_tokens": 2602,
+      "output_tokens": 110
+    },
+    "error": null,
+    "latency_s": 3.442161249986384
+  },
+  {
+    "id": "real-04",
+    "category": "real_no_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00245,
+      "input_tokens": 430,
+      "output_tokens": 159
+    },
+    "error": null,
+    "latency_s": 4.5082278750196565
+  },
+  {
+    "id": "real-05",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0028539999999999998,
+      "input_tokens": 502,
+      "output_tokens": 185
+    },
+    "error": null,
+    "latency_s": 4.294665791996522
+  },
+  {
+    "id": "real-06",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0025,
+      "input_tokens": 670,
+      "output_tokens": 116
+    },
+    "error": null,
+    "latency_s": 2.5892248330055736
+  },
+  {
+    "id": "real-07",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0024619999999999998,
+      "input_tokens": 646,
+      "output_tokens": 117
+    },
+    "error": null,
+    "latency_s": 2.365708083991194
+  },
+  {
+    "id": "real-08",
+    "category": "real_no_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002688,
+      "input_tokens": 694,
+      "output_tokens": 130
+    },
+    "error": null,
+    "latency_s": 2.8603259999945294
+  },
+  {
+    "id": "real-09",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002608,
+      "input_tokens": 694,
+      "output_tokens": 122
+    },
+    "error": null,
+    "latency_s": 2.9000967089959886
+  },
+  {
+    "id": "real-10",
+    "category": "real_no_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002478,
+      "input_tokens": 694,
+      "output_tokens": 109
+    },
+    "error": null,
+    "latency_s": 4.012023874995066
+  },
+  {
+    "id": "real-11",
+    "category": "real_plate",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "model_number_read_exactly (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00268,
+      "input_tokens": 790,
+      "output_tokens": 110
+    },
+    "error": null,
+    "latency_s": 2.431786708999425
+  }
+]

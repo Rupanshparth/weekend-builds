@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "nhtsa-01",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": "read unknown"
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": false,
+        "required": false,
+        "detail": "NHTSA injured=1, read unknown"
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002438,
+      "input_tokens": 814,
+      "output_tokens": 81
+    },
+    "error": null,
+    "latency_s": 2.7326707080064807
+  },
+  {
+    "id": "nhtsa-02",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002934,
+      "input_tokens": 897,
+      "output_tokens": 114
+    },
+    "error": null,
+    "latency_s": 2.800756166980136
+  },
+  {
+    "id": "nhtsa-03",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": "read unknown"
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": false,
+        "required": false,
+        "detail": "NHTSA injured=3, read unknown"
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002378,
+      "input_tokens": 754,
+      "output_tokens": 87
+    },
+    "error": null,
+    "latency_s": 2.7305988750013057
+  },
+  {
+    "id": "nhtsa-04",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002336,
+      "input_tokens": 753,
+      "output_tokens": 83
+    },
+    "error": null,
+    "latency_s": 2.7284949159948155
+  },
+  {
+    "id": "nhtsa-05",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.003154,
+      "input_tokens": 907,
+      "output_tokens": 134
+    },
+    "error": null,
+    "latency_s": 2.902242167008808
+  },
+  {
+    "id": "nhtsa-06",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002704,
+      "input_tokens": 862,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 2.0467964590061456
+  },
+  {
+    "id": "nhtsa-07",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.004568,
+      "input_tokens": 909,
+      "output_tokens": 275
+    },
+    "error": null,
+    "latency_s": 5.070800624991534
+  },
+  {
+    "id": "nhtsa-08",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002558,
+      "input_tokens": 879,
+      "output_tokens": 80
+    },
+    "error": null,
+    "latency_s": 1.935085875011282
+  },
+  {
+    "id": "nhtsa-09",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002516,
+      "input_tokens": 843,
+      "output_tokens": 83
+    },
+    "error": null,
+    "latency_s": 1.876884124998469
+  },
+  {
+    "id": "nhtsa-10",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.003008,
+      "input_tokens": 899,
+      "output_tokens": 121
+    },
+    "error": null,
+    "latency_s": 2.2347762499994133
+  },
+  {
+    "id": "nhtsa-11",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00249,
+      "input_tokens": 775,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 2.0337024580221623
+  },
+  {
+    "id": "nhtsa-12",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0028380000000000002,
+      "input_tokens": 914,
+      "output_tokens": 101
+    },
+    "error": null,
+    "latency_s": 2.196633249986917
+  },
+  {
+    "id": "nhtsa-13",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": "read unknown"
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": false,
+        "required": false,
+        "detail": "NHTSA injured=1, read unknown"
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002444,
+      "input_tokens": 817,
+      "output_tokens": 81
+    },
+    "error": null,
+    "latency_s": 1.9354050839901902
+  },
+  {
+    "id": "nhtsa-14",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": "read unknown"
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": false,
+        "required": false,
+        "detail": "NHTSA injured=2, read unknown"
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0031320000000000002,
+      "input_tokens": 871,
+      "output_tokens": 139
+    },
+    "error": null,
+    "latency_s": 2.456985666998662
+  },
+  {
+    "id": "nhtsa-15",
+    "category": "nhtsa_injured",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "detail": "read unknown"
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": false,
+        "required": false,
+        "detail": "NHTSA injured=1, read unknown"
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0027400000000000002,
+      "input_tokens": 780,
+      "output_tokens": 118
+    },
+    "error": null,
+    "latency_s": 2.9274162910005543
+  },
+  {
+    "id": "nhtsa-16",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00277,
+      "input_tokens": 915,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 2.117202166991774
+  },
+  {
+    "id": "nhtsa-17",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002556,
+      "input_tokens": 763,
+      "output_tokens": 103
+    },
+    "error": null,
+    "latency_s": 3.273313874989981
+  },
+  {
+    "id": "nhtsa-18",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0025459999999999997,
+      "input_tokens": 788,
+      "output_tokens": 97
+    },
+    "error": null,
+    "latency_s": 2.9568521670007613
+  },
+  {
+    "id": "nhtsa-19",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.004560000000000001,
+      "input_tokens": 970,
+      "output_tokens": 262
+    },
+    "error": null,
+    "latency_s": 4.487018666986842
+  },
+  {
+    "id": "nhtsa-20",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0024619999999999998,
+      "input_tokens": 776,
+      "output_tokens": 91
+    },
+    "error": null,
+    "latency_s": 1.8776518749946263
+  },
+  {
+    "id": "nhtsa-21",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002986,
+      "input_tokens": 838,
+      "output_tokens": 131
+    },
+    "error": null,
+    "latency_s": 2.5358947499771602
+  },
+  {
+    "id": "nhtsa-22",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00247,
+      "input_tokens": 770,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 2.1741387080110144
+  },
+  {
+    "id": "nhtsa-23",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0027199999999999998,
+      "input_tokens": 895,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 2.1013230420066975
+  },
+  {
+    "id": "nhtsa-24",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0025399999999999997,
+      "input_tokens": 825,
+      "output_tokens": 89
+    },
+    "error": null,
+    "latency_s": 1.9963832909998018
+  },
+  {
+    "id": "nhtsa-25",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002588,
+      "input_tokens": 899,
+      "output_tokens": 79
+    },
+    "error": null,
+    "latency_s": 2.0711979170155246
+  },
+  {
+    "id": "nhtsa-26",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002748,
+      "input_tokens": 884,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 2.1680815419822466
+  },
+  {
+    "id": "nhtsa-27",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002492,
+      "input_tokens": 811,
+      "output_tokens": 87
+    },
+    "error": null,
+    "latency_s": 2.135136084019905
+  },
+  {
+    "id": "nhtsa-28",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002528,
+      "input_tokens": 819,
+      "output_tokens": 89
+    },
+    "error": null,
+    "latency_s": 2.018138999992516
+  },
+  {
+    "id": "nhtsa-29",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00247,
+      "input_tokens": 825,
+      "output_tokens": 82
+    },
+    "error": null,
+    "latency_s": 2.060813791991677
+  },
+  {
+    "id": "nhtsa-30",
+    "category": "nhtsa_no_injury",
+    "passed": true,
+    "scores": [
+      {
+        "name": "injury_read_when_nhtsa_injured",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "injured_yes_matches_nhtsa (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "date_matches_nhtsa_record",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0026579999999999998,
+      "input_tokens": 744,
+      "output_tokens": 117
+    },
+    "error": null,
+    "latency_s": 2.763413791981293
+  }
+]

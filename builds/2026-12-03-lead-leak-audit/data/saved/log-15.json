@@ -1,0 +1,38 @@
+{
+ "C15-034": {
+  "label": "not_a_lead",
+  "reason": "Wrong number; caller was trying to reach a pharmacy."
+ },
+ "C15-029": {
+  "label": "job_request",
+  "reason": "Requests same-day service for a furnace blowing cold air."
+ },
+ "C15-025": {
+  "label": "status_question",
+  "reason": "Asks whether checks are accepted for an existing service payment."
+ },
+ "C15-027": {
+  "label": "status_question",
+  "reason": "Asks about financing paperwork already sent, not new work."
+ },
+ "C15-026": {
+  "label": "not_a_lead",
+  "reason": "Business listing solicitation, not a service request."
+ },
+ "C15-031": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C15-028": {
+  "label": "job_request",
+  "reason": "Calls on a neighbor\u2019s behalf because her heat is out."
+ },
+ "C15-033": {
+  "label": "not_a_lead",
+  "reason": "Sales pitch about lowering merchant processing fees."
+ },
+ "C15-035": {
+  "label": "job_request",
+  "reason": "Seeks urgent plumbing help for a main-line backup."
+ }
+}

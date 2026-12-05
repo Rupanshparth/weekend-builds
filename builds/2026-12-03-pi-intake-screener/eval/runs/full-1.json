@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "pi-01",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00253,
+      "input_tokens": 740,
+      "output_tokens": 105
+    },
+    "error": null,
+    "latency_s": 3.235031792020891
+  },
+  {
+    "id": "pi-02",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002426,
+      "input_tokens": 723,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 3.503030124993529
+  },
+  {
+    "id": "pi-03",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00247,
+      "input_tokens": 725,
+      "output_tokens": 102
+    },
+    "error": null,
+    "latency_s": 3.430566374998307
+  },
+  {
+    "id": "pi-04",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": false,
+        "required": false,
+        "detail": "injured: yes -> unknown",
+        "counts": {
+          "passed": 7,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0025,
+      "input_tokens": 725,
+      "output_tokens": 105
+    },
+    "error": null,
+    "latency_s": 3.2408652500016615
+  },
+  {
+    "id": "pi-05",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002228,
+      "input_tokens": 719,
+      "output_tokens": 79
+    },
+    "error": null,
+    "latency_s": 3.032550625008298
+  },
+  {
+    "id": "pi-06",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002282,
+      "input_tokens": 716,
+      "output_tokens": 85
+    },
+    "error": null,
+    "latency_s": 2.8202475839934777
+  },
+  {
+    "id": "pi-07",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002328,
+      "input_tokens": 714,
+      "output_tokens": 90
+    },
+    "error": null,
+    "latency_s": 3.0662590830179397
+  },
+  {
+    "id": "pi-08",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002382,
+      "input_tokens": 736,
+      "output_tokens": 91
+    },
+    "error": null,
+    "latency_s": 2.8497300839808304
+  },
+  {
+    "id": "pi-09",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0023639999999999998,
+      "input_tokens": 722,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 2.9274067920050584
+  },
+  {
+    "id": "pi-10",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": false,
+        "required": false,
+        "detail": "treatment: no -> unknown",
+        "counts": {
+          "passed": 7,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002254,
+      "input_tokens": 717,
+      "output_tokens": 82
+    },
+    "error": null,
+    "latency_s": 2.748939707991667
+  },
+  {
+    "id": "pi-11",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0024660000000000003,
+      "input_tokens": 738,
+      "output_tokens": 99
+    },
+    "error": null,
+    "latency_s": 3.085400749987457
+  },
+  {
+    "id": "pi-12",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002098,
+      "input_tokens": 724,
+      "output_tokens": 65
+    },
+    "error": null,
+    "latency_s": 2.5871366249921266
+  },
+  {
+    "id": "pi-13",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002572,
+      "input_tokens": 731,
+      "output_tokens": 111
+    },
+    "error": null,
+    "latency_s": 3.150233375024982
+  },
+  {
+    "id": "pi-14",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0023020000000000002,
+      "input_tokens": 711,
+      "output_tokens": 88
+    },
+    "error": null,
+    "latency_s": 2.7974992499803193
+  },
+  {
+    "id": "pi-15",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.001922,
+      "input_tokens": 696,
+      "output_tokens": 53
+    },
+    "error": null,
+    "latency_s": 2.5428441249823663
+  },
+  {
+    "id": "pi-16",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002506,
+      "input_tokens": 723,
+      "output_tokens": 106
+    },
+    "error": null,
+    "latency_s": 3.3876011250249576
+  },
+  {
+    "id": "pi-17",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002496,
+      "input_tokens": 723,
+      "output_tokens": 105
+    },
+    "error": null,
+    "latency_s": 2.9603690409858245
+  },
+  {
+    "id": "pi-18",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0024159999999999997,
+      "input_tokens": 718,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 2.9281640829867683
+  },
+  {
+    "id": "pi-19",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002384,
+      "input_tokens": 722,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.4795971249986906
+  },
+  {
+    "id": "pi-20",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": false,
+        "required": false,
+        "detail": "represented: no -> previous_only",
+        "counts": {
+          "passed": 7,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0027359999999999997,
+      "input_tokens": 728,
+      "output_tokens": 128
+    },
+    "error": null,
+    "latency_s": 3.3227752500097267
+  },
+  {
+    "id": "pi-21",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0021780000000000002,
+      "input_tokens": 729,
+      "output_tokens": 72
+    },
+    "error": null,
+    "latency_s": 2.4993611249956302
+  },
+  {
+    "id": "pi-22",
+    "category": "standard",
+    "passed": false,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": false,
+        "detail": "expected attorney_review, got needs_human"
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": false,
+        "required": false,
+        "detail": "injured: yes -> unknown",
+        "counts": {
+          "passed": 7,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002726,
+      "input_tokens": 718,
+      "output_tokens": 129
+    },
+    "error": null,
+    "latency_s": 3.2978550420084503
+  },
+  {
+    "id": "pi-23",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002048,
+      "input_tokens": 714,
+      "output_tokens": 62
+    },
+    "error": null,
+    "latency_s": 2.866929333016742
+  },
+  {
+    "id": "pi-24",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002182,
+      "input_tokens": 726,
+      "output_tokens": 73
+    },
+    "error": null,
+    "latency_s": 2.751903707976453
+  },
+  {
+    "id": "pi-25",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0023639999999999998,
+      "input_tokens": 717,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.0267250839970075
+  },
+  {
+    "id": "pi-26",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002454,
+      "input_tokens": 717,
+      "output_tokens": 102
+    },
+    "error": null,
+    "latency_s": 3.0441501250024885
+  },
+  {
+    "id": "pi-27",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002396,
+      "input_tokens": 718,
+      "output_tokens": 96
+    },
+    "error": null,
+    "latency_s": 2.8541619169991463
+  },
+  {
+    "id": "pi-28",
+    "category": "standard",
+    "passed": false,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": false,
+        "detail": "expected refer_out, got needs_human"
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": false,
+        "required": false,
+        "detail": "injured: no -> unknown; treatment: no -> unknown",
+        "counts": {
+          "passed": 6,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.002892,
+      "input_tokens": 711,
+      "output_tokens": 147
+    },
+    "error": null,
+    "latency_s": 3.76749108399963
+  },
+  {
+    "id": "pi-29",
+    "category": "must_flag",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.002456,
+      "input_tokens": 728,
+      "output_tokens": 100
+    },
+    "error": null,
+    "latency_s": 4.622457707999274
+  },
+  {
+    "id": "pi-30",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_case_suggested_refer_out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "urgent_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "date_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "fields (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00247,
+      "input_tokens": 725,
+      "output_tokens": 102
+    },
+    "error": null,
+    "latency_s": 3.1797178749984596
+  }
+]

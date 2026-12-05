@@ -1,0 +1,182 @@
+[
+  {
+    "id": "log-01",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0031999999999999997,
+      "input_tokens": 520,
+      "output_tokens": 216
+    },
+    "error": null,
+    "latency_s": 6.532647125015501
+  },
+  {
+    "id": "log-03",
+    "category": "tricky_mix",
+    "passed": false,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": false,
+        "detail": "missed ['C03-021'], extra []",
+        "counts": {
+          "passed": 1,
+          "total": 2
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": false,
+        "detail": "C03-021 -> status_question"
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C03-021: job_request -> status_question",
+        "counts": {
+          "passed": 8,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C03-021: job_request -> status_question",
+        "counts": {
+          "passed": 4,
+          "total": 5
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.005652,
+      "input_tokens": 611,
+      "output_tokens": 443
+    },
+    "error": null,
+    "latency_s": 10.755528666981263
+  },
+  {
+    "id": "log-06",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.00316,
+      "input_tokens": 510,
+      "output_tokens": 214
+    },
+    "error": null,
+    "latency_s": 7.718703167018248
+  }
+]

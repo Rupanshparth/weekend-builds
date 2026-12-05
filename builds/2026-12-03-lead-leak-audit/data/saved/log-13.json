@@ -1,0 +1,58 @@
+{
+ "C13-030": {
+  "label": "job_request",
+  "reason": "Requests a return visit because the AC stopped cooling again."
+ },
+ "C13-036": {
+  "label": "not_a_lead",
+  "reason": "A supplier offers to restock filters and coils."
+ },
+ "C13-031": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that made noise and stopped."
+ },
+ "C13-042": {
+  "label": "status_question",
+  "reason": "Asks whether the scheduled technician is still coming."
+ },
+ "C13-035": {
+  "label": "job_request",
+  "reason": "Asks for a quote to install a ductless mini split."
+ },
+ "C13-040": {
+  "label": "job_request",
+  "reason": "Requests a quote to replace an older AC unit."
+ },
+ "C13-039": {
+  "label": "job_request",
+  "reason": "Requests a service visit for a blank thermostat and unresponsive system."
+ },
+ "C13-037": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate invoice charge."
+ },
+ "C13-038": {
+  "label": "job_request",
+  "reason": "Requests pricing for a tankless water heater installation."
+ },
+ "C13-044": {
+  "label": "job_request",
+  "reason": "Requests a service visit for a rental unit without heat."
+ },
+ "C13-032": {
+  "label": "not_a_lead",
+  "reason": "Pitches lower merchant processing fees."
+ },
+ "C13-034": {
+  "label": "not_a_lead",
+  "reason": "Automated pitch about verifying a business listing."
+ },
+ "C13-033": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate invoice charge."
+ },
+ "C13-041": {
+  "label": "job_request",
+  "reason": "Asks for a quote to install a ductless mini split."
+ }
+}

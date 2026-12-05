@@ -1,0 +1,38 @@
+{
+ "C20-033": {
+  "label": "job_request",
+  "reason": "Requests heating service for a rental unit this week."
+ },
+ "C20-032": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C20-035": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C20-027": {
+  "label": "job_request",
+  "reason": "Requests a quote for AC replacement."
+ },
+ "C20-030": {
+  "label": "job_request",
+  "reason": "Requests a quote for AC replacement."
+ },
+ "C20-029": {
+  "label": "not_a_lead",
+  "reason": "A parts supplier is offering to restock filters and coils."
+ },
+ "C20-025": {
+  "label": "unclear",
+  "reason": "References a prior conversation without specifying the request."
+ },
+ "C20-028": {
+  "label": "job_request",
+  "reason": "Seeks urgent help with a main line backup."
+ },
+ "C20-031": {
+  "label": "job_request",
+  "reason": "Asks for pricing to install a ductless mini-split."
+ }
+}

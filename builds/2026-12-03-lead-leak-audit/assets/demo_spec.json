@@ -1,0 +1,43 @@
+{
+ "hook": "Paid leads your client never called back",
+ "hook_sub": "Lead leak audit for agencies with home-services clients",
+ "footage": "_video/raw.mp4",
+ "footage_start": 0.0,
+ "footage_end": 13.5,
+ "captions": [
+  [
+   2.6,
+   6.5,
+   "One month of a client's call log"
+  ],
+  [
+   6.5,
+   10,
+   "Job requests missed and never reached"
+  ],
+  [
+   10,
+   13.5,
+   "Spam and vendors filtered out"
+  ]
+ ],
+ "results": [
+  [
+   "20-21 / 25",
+   "months with the exact lost-lead list"
+  ],
+  [
+   "0",
+   "spam or vendor calls counted as leads"
+  ],
+  [
+   "$0.0049",
+   "per month of calls audited"
+  ]
+ ],
+ "data_line": "25 synthetic months, 3 runs, GPT-6.2 Sol",
+ "breaks": "Open-estimate callbacks get read as admin.",
+ "breaks_sub": "7 of 15 times it filed it as an existing-job question. The other 8 went to a person.",
+ "end": "White-label for agencies",
+ "end_sub": "2-week fixed build  \u00b7  Parth"
+}

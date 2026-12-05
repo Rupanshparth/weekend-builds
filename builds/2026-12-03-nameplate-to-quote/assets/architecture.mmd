@@ -1,0 +1,5 @@
+flowchart LR
+  A[Homeowner photo<br/>of the plate] --> B[gpt-6.2-sol vision<br/>transcribes 4 fields + readable flag<br/>never fills a character]
+  B --> C[Code: brand format check<br/>decode size + year per brand]
+  C -- format fails or unreadable --> D[Ask for a clearer photo<br/>no size, no quote]
+  C --> E[Code: quote tier from size<br/>R-22 flag, age]

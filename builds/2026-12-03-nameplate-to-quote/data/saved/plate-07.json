@@ -1,0 +1,18 @@
+{
+ "brand": {
+  "value": "NORTHWIND COMFORT",
+  "readable": "clear"
+ },
+ "model_number": {
+  "value": "NWC-4A042-8",
+  "readable": "clear"
+ },
+ "serial_number": {
+  "value": "NW125293126",
+  "readable": "clear"
+ },
+ "refrigerant": {
+  "value": "R-410A",
+  "readable": "clear"
+ }
+}

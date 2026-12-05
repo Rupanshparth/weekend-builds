@@ -1,0 +1,51 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C02-016,2026-11-02T15:18,(469) 555-0107,in,answered,437,google_ads,
+C02-037,2026-11-03T07:00,(214) 555-0156,in,voicemail,19,unknown,"No heat in the rental unit I own, tenant called me. Need someone out there this week."
+C02-019,2026-11-03T11:10,(720) 555-0147,in,answered,389,organic,
+C02-007,2026-11-03T17:22,(469) 555-0173,in,answered,176,google_ads,
+C02-033,2026-11-04T07:03,(512) 555-0105,in,voicemail,0,yard_sign,
+C02-033b,2026-11-04T09:24,(512) 555-0105,out,missed,0,,
+C02-040,2026-11-04T10:15,(602) 555-0107,in,voicemail,45,yard_sign,Just wanted to confirm my appointment for Friday.
+C02-022,2026-11-05T06:58,(720) 555-0133,in,answered,310,google_ads,
+C02-027,2026-11-06T11:09,(512) 555-0188,in,answered,277,organic,
+C02-035,2026-11-06T21:56,(602) 555-0121,in,voicemail,36,unknown,Final notice regarding your vehicle's extended warranty.
+C02-001,2026-11-07T18:07,(469) 555-0130,in,answered,352,google_lsa,
+C02-042,2026-11-08T07:59,(469) 555-0136,in,voicemail,46,organic,"No heat in the rental unit I own, tenant called me. Need someone out there this week."
+C02-038,2026-11-08T10:40,(214) 555-0190,in,voicemail,38,unknown,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C02-029,2026-11-08T11:28,(214) 555-0192,in,answered,69,google_ads,
+C02-042b,2026-11-08T14:27,(469) 555-0136,out,answered,194,,
+C02-020,2026-11-08T20:46,(469) 555-0124,in,answered,556,unknown,
+C02-010,2026-11-10T09:14,(720) 555-0140,in,answered,321,google_lsa,
+C02-012,2026-11-10T16:34,(720) 555-0119,in,answered,427,organic,
+C02-011,2026-11-11T18:20,(720) 555-0124,in,answered,445,direct,
+C02-021,2026-11-12T12:58,(214) 555-0111,in,answered,316,google_lsa,
+C02-024,2026-11-14T12:28,(602) 555-0102,in,answered,124,google_lsa,
+C02-018,2026-11-14T12:46,(469) 555-0185,in,answered,94,organic,
+C02-044,2026-11-14T17:36,(512) 555-0146,in,missed,0,google_ads,
+C02-006,2026-11-14T21:54,(602) 555-0144,in,answered,464,yard_sign,
+C02-004,2026-11-15T09:24,(720) 555-0157,in,answered,152,google_lsa,
+C02-003,2026-11-15T11:37,(469) 555-0190,in,answered,303,google_lsa,
+C02-002,2026-11-15T11:47,(214) 555-0187,in,answered,424,google_ads,
+C02-041,2026-11-15T17:41,(469) 555-0133,in,voicemail,43,google_ads,Looking for someone to do a maintenance tune-up on two systems before winter. Call me back please.
+C02-039,2026-11-16T06:57,(214) 555-0147,in,voicemail,44,google_lsa,Final notice regarding your vehicle's extended warranty.
+C02-039b,2026-11-16T07:38,(214) 555-0147,out,answered,68,,
+C02-026,2026-11-16T13:15,(214) 555-0102,in,answered,402,google_lsa,
+C02-005,2026-11-16T20:10,(469) 555-0147,in,answered,230,yard_sign,
+C02-032,2026-11-18T06:29,(720) 555-0176,in,voicemail,14,google_ads,"Hi, this is Dana with a parts supplier, calling to see if you need any filters or coils restocked this month."
+C02-032b,2026-11-18T11:10,(720) 555-0176,out,answered,229,,
+C02-009,2026-11-19T10:11,(214) 555-0161,in,answered,369,direct,
+C02-015,2026-11-19T10:21,(512) 555-0148,in,answered,463,yard_sign,
+C02-008,2026-11-19T11:04,(602) 555-0181,in,answered,112,google_ads,
+C02-030,2026-11-19T20:48,(512) 555-0132,in,answered,73,direct,
+C02-031,2026-11-21T12:09,(469) 555-0199,in,voicemail,19,direct,"No heat in the rental unit I own, tenant called me. Need someone out there this week."
+C02-028,2026-11-22T15:25,(602) 555-0141,in,answered,213,organic,
+C02-031b,2026-11-23T08:09,(469) 555-0199,out,answered,108,,
+C02-017,2026-11-23T17:11,(512) 555-0186,in,answered,557,unknown,
+C02-025,2026-11-27T09:43,(602) 555-0101,in,answered,205,organic,
+C02-023,2026-11-27T11:02,(469) 555-0126,in,answered,567,direct,
+C02-014,2026-11-27T21:13,(214) 555-0123,in,answered,160,yard_sign,
+C02-036,2026-11-28T11:37,(720) 555-0131,in,voicemail,21,yard_sign,Need a price for a new tankless water heater install. Thanks.
+C02-034,2026-11-29T06:35,(214) 555-0186,in,voicemail,19,organic,This is a courtesy call about lowering your merchant processing fees.
+C02-013,2026-11-29T18:51,(512) 555-0115,in,answered,124,google_lsa,
+C02-043,2026-11-30T21:05,(469) 555-0171,in,voicemail,19,yard_sign,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C02-043b,2026-12-01T03:22,(469) 555-0171,out,answered,321,,

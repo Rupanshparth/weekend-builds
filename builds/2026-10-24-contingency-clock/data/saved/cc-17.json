@@ -1,0 +1,81 @@
+{
+ "doc": "cc-17.pdf",
+ "acceptance_date": "2026-11-03",
+ "acceptance_status": "clear",
+ "acceptance_quote": "November 3, 2026",
+ "acceptance_page": 1,
+ "rows": [
+  {
+   "id": "earnest_money",
+   "event": "earnest_money",
+   "label": "Earnest money deposit due",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-06",
+   "deadline_time": "17:00",
+   "counting_rule": "3 business days after acceptance (Tue Nov 3)",
+   "explanation": "Business day 3 after acceptance.",
+   "quote": "4.1 Within three (3) business days after the Mutual Acceptance Date, Buyer shall deliver the Earnest Money deposit to the Escrow Agent.",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 3,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "UNIT_UNSPECIFIED",
+     "message": "The clause says \"days\" without saying calendar or business."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than seven (7) days after the Mutual Acceptance Date (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 7,
+   "unit": "unspecified",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "UNIT_UNSPECIFIED",
+     "message": "The clause says \"days\" without saying calendar or business."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.3 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within thirty (30) days after the Mutual Acceptance Date (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 30,
+   "unit": "unspecified",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 3609,
+  "output_tokens": 469,
+  "cost_usd": 0.011907999999999998
+ },
+ "latency_s": 5.54001141700428,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.011907999999999998
+}

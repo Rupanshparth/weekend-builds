@@ -1,0 +1,86 @@
+{
+ "doc": "cc-20.pdf",
+ "acceptance_date": null,
+ "acceptance_status": "blank",
+ "acceptance_quote": "MUTUAL ACCEPTANCE DATE",
+ "acceptance_page": 1,
+ "rows": [
+  {
+   "id": "earnest_money",
+   "event": "earnest_money",
+   "label": "Earnest money deposit due",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "NO_ACCEPTANCE_DATE",
+     "message": "The Date of Acceptance is blank, so nothing can be counted."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.1 Within three (3) business days after the Mutual Acceptance Date, Buyer shall deliver the Earnest Money deposit to the Escrow Agent.",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 3,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "NO_ACCEPTANCE_DATE",
+     "message": "The Date of Acceptance is blank, so nothing can be counted."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than seven (7) business days after the Mutual Acceptance Date (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 7,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "appraisal",
+   "event": "appraisal",
+   "label": "Appraisal contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "NO_ACCEPTANCE_DATE",
+     "message": "The Date of Acceptance is blank, so nothing can be counted."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.3 Buyer's obligations are contingent on the Property appraising at not less than the Purchase Price; Buyer shall give written notice of any appraisal shortfall within fifteen (15) calendar days after the Mutual Acceptance Date.",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 15,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 3609,
+  "output_tokens": 367,
+  "cost_usd": 0.010887999999999998
+ },
+ "latency_s": 6.485549582983367,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.010887999999999998
+}

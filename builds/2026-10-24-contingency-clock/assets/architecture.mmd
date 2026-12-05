@@ -1,0 +1,21 @@
+flowchart LR
+    PDF["Purchase agreement PDF<br/>text, two-column, or scanned"] --> IMG["Render pages to images"]
+    IMG --> VLM["Vision model: one call per contract<br/>reads clause text, number, unit, anchor, page<br/>never computes a date"]
+    VLM --> CHK{"Checks, plain code"}
+    CHK -- "any flag" --> HOLD["NEEDS A HUMAN, no date computed<br/>unit says only 'days'<br/>acceptance blank, unreadable or altered<br/>body vs addendum conflict<br/>digits vs words disagree<br/>handwritten edit or other anchor<br/>quote not in PDF text layer"]
+    CHK -- "all clear" --> RULES["Rule set v1.0, plain code<br/>calendar vs business days<br/>weekend + federal holiday roll<br/>5:00 PM local"]
+    RULES --> READY["READY row<br/>date + why + quoted clause + page"]
+    HOLD --> HUMAN["Reviewer types the date<br/>after reading the contract"]
+    READY --> APPROVE{"Human approves each row"}
+    HUMAN --> APPROVE
+    APPROVE -- "approved rows only" --> ICS["calendar .ics"]
+    VLM --> LOG[("usage.csv<br/>tokens, cost, latency")]
+
+    classDef code fill:#e8f1ff,stroke:#2b5fb4,color:#102a54
+    classDef model fill:#fff1dc,stroke:#b8741a,color:#4a2d05
+    classDef alert fill:#ffe3e0,stroke:#b3261e,color:#4a0f0b
+    classDef human fill:#e6f6ea,stroke:#1f7a3d,color:#0d3b1c
+    class IMG,CHK,RULES,READY,ICS code
+    class VLM model
+    class HOLD alert
+    class HUMAN,APPROVE human

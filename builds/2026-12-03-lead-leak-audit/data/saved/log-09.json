@@ -1,0 +1,74 @@
+{
+ "C09-025": {
+  "label": "job_request",
+  "reason": "Requests a quote to replace an aging AC unit."
+ },
+ "C09-036": {
+  "label": "job_request",
+  "reason": "Requests a quote to replace an aging AC unit."
+ },
+ "C09-037": {
+  "label": "job_request",
+  "reason": "Requests pre-winter maintenance on two systems."
+ },
+ "C09-031": {
+  "label": "job_request",
+  "reason": "Requests pre-winter maintenance on two systems."
+ },
+ "C09-030": {
+  "label": "not_a_lead",
+  "reason": "Calls about a technician job opening."
+ },
+ "C09-024": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller explains why they called."
+ },
+ "C09-021": {
+  "label": "not_a_lead",
+  "reason": "Recruiting firm offers HVAC technician candidates."
+ },
+ "C09-026": {
+  "label": "job_request",
+  "reason": "Asks for pricing to install a ductless mini split."
+ },
+ "C09-023": {
+  "label": "job_request",
+  "reason": "Requests service for a leaking sink at a dental practice."
+ },
+ "C09-033": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller explains why they called."
+ },
+ "C09-028": {
+  "label": "not_a_lead",
+  "reason": "Pitches lower merchant processing fees."
+ },
+ "C09-029": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate charge on an existing invoice."
+ },
+ "C09-020": {
+  "label": "unclear",
+  "reason": "References a prior conversation without identifying the issue."
+ },
+ "C09-027": {
+  "label": "job_request",
+  "reason": "Wants to book service for a running, leaking toilet."
+ },
+ "C09-022": {
+  "label": "job_request",
+  "reason": "Seeks heating repair on behalf of a neighbor."
+ },
+ "C09-035": {
+  "label": "job_request",
+  "reason": "Asks for pricing to install a ductless mini split."
+ },
+ "C09-034": {
+  "label": "status_question",
+  "reason": "Asks when a part will arrive after a technician visit."
+ },
+ "C09-032": {
+  "label": "not_a_lead",
+  "reason": "Pitches marketing services to generate contractor leads."
+ }
+}

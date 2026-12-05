@@ -1,0 +1,38 @@
+{
+ "C03-026": {
+  "label": "job_request",
+  "reason": "Needs urgent plumbing service for a main line backup."
+ },
+ "C03-023": {
+  "label": "not_a_lead",
+  "reason": "A recruiting firm is offering HVAC staffing services."
+ },
+ "C03-024": {
+  "label": "not_a_lead",
+  "reason": "The county permit office is returning an inspection scheduling call."
+ },
+ "C03-022": {
+  "label": "unclear",
+  "reason": "The caller does not identify the topic or request."
+ },
+ "C03-025": {
+  "label": "not_a_lead",
+  "reason": "The call concerns a business listing, not home service."
+ },
+ "C03-027": {
+  "label": "status_question",
+  "reason": "Asks when a part will arrive after a technician visit."
+ },
+ "C03-029": {
+  "label": "status_question",
+  "reason": "Asks when a part will arrive after a technician visit."
+ },
+ "C03-021": {
+  "label": "unclear",
+  "reason": "Asks about financing paperwork without confirming or requesting work."
+ },
+ "C03-028": {
+  "label": "not_a_lead",
+  "reason": "A supplier is offering to restock filters and coils."
+ }
+}

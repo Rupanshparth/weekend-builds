@@ -1,0 +1,54 @@
+{
+ "C17-035": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that stopped working."
+ },
+ "C17-029": {
+  "label": "status_question",
+  "reason": "Asks when the part from a previous service visit will arrive."
+ },
+ "C17-032": {
+  "label": "job_request",
+  "reason": "Requests same-day service for a furnace blowing cold air."
+ },
+ "C17-040": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C17-039": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that stopped working."
+ },
+ "C17-033": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency pitches lead generation services."
+ },
+ "C17-034": {
+  "label": "not_a_lead",
+  "reason": "Parts supplier offers to restock filters or coils."
+ },
+ "C17-037": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C17-041": {
+  "label": "not_a_lead",
+  "reason": "Robocall requests business listing verification."
+ },
+ "C17-036": {
+  "label": "not_a_lead",
+  "reason": "Job seeker calls about a service technician posting."
+ },
+ "C17-030": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller explains why they called."
+ },
+ "C17-038": {
+  "label": "not_a_lead",
+  "reason": "Unsolicited vehicle warranty notice, not a service request."
+ },
+ "C17-031": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "C16-034": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C16-039": {
+  "label": "job_request",
+  "reason": "Reports a main line backup and requests an urgent callback."
+ },
+ "C16-038": {
+  "label": "status_question",
+  "reason": "Asks when the part for an existing job will arrive."
+ },
+ "C16-046": {
+  "label": "not_a_lead",
+  "reason": "Wrong number; caller intended to reach a pharmacy."
+ },
+ "C16-047": {
+  "label": "job_request",
+  "reason": "Reports a main line backup and requests an urgent callback."
+ },
+ "C16-033": {
+  "label": "not_a_lead",
+  "reason": "Sales pitch about lowering merchant processing fees."
+ },
+ "C16-036": {
+  "label": "job_request",
+  "reason": "Requests a quote for tankless water heater installation."
+ },
+ "C16-035": {
+  "label": "job_request",
+  "reason": "Requests a same-day visit for a furnace blowing cold air."
+ },
+ "C16-042": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C16-043": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a backed-up sink and stuck disposal."
+ },
+ "C16-032": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency pitches lead generation services."
+ },
+ "C16-044": {
+  "label": "not_a_lead",
+  "reason": "Wrong number; caller intended to reach a pharmacy."
+ },
+ "C16-045": {
+  "label": "job_request",
+  "reason": "Requests a quote for ductless mini-split installation."
+ },
+ "C16-040": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C16-041": {
+  "label": "not_a_lead",
+  "reason": "Sales pitch about lowering merchant processing fees."
+ },
+ "C16-030": {
+  "label": "unclear",
+  "reason": "Caller only says hello and gives no reason for calling."
+ }
+}

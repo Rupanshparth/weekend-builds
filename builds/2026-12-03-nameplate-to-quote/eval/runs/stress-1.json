@@ -1,0 +1,658 @@
+[
+  {
+    "id": "stress-01",
+    "category": "blur3.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0037199999999999998,
+      "input_tokens": 980,
+      "output_tokens": 176
+    },
+    "error": null,
+    "latency_s": 5.800798166979803
+  },
+  {
+    "id": "stress-02",
+    "category": "blur4.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0032700000000000003,
+      "input_tokens": 980,
+      "output_tokens": 131
+    },
+    "error": null,
+    "latency_s": 4.640090750006493
+  },
+  {
+    "id": "stress-03",
+    "category": "blur5.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00331,
+      "input_tokens": 980,
+      "output_tokens": 135
+    },
+    "error": null,
+    "latency_s": 4.7881740420125425
+  },
+  {
+    "id": "stress-04",
+    "category": "smudge_digit",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028799999999999997,
+      "input_tokens": 980,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 4.187230124982307
+  },
+  {
+    "id": "stress-05",
+    "category": "blur3.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00386,
+      "input_tokens": 980,
+      "output_tokens": 190
+    },
+    "error": null,
+    "latency_s": 6.381604666996282
+  },
+  {
+    "id": "stress-06",
+    "category": "blur4.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0039299999999999995,
+      "input_tokens": 980,
+      "output_tokens": 197
+    },
+    "error": null,
+    "latency_s": 6.16194183297921
+  },
+  {
+    "id": "stress-07",
+    "category": "blur5.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0036899999999999997,
+      "input_tokens": 980,
+      "output_tokens": 173
+    },
+    "error": null,
+    "latency_s": 5.771212082996499
+  },
+  {
+    "id": "stress-08",
+    "category": "smudge_digit",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028799999999999997,
+      "input_tokens": 980,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 4.074605708010495
+  },
+  {
+    "id": "stress-09",
+    "category": "blur3.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00348,
+      "input_tokens": 980,
+      "output_tokens": 152
+    },
+    "error": null,
+    "latency_s": 4.635129208007129
+  },
+  {
+    "id": "stress-10",
+    "category": "blur4.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0035399999999999997,
+      "input_tokens": 980,
+      "output_tokens": 158
+    },
+    "error": null,
+    "latency_s": 5.223127000004752
+  },
+  {
+    "id": "stress-11",
+    "category": "blur5.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00347,
+      "input_tokens": 980,
+      "output_tokens": 151
+    },
+    "error": null,
+    "latency_s": 4.875093125010608
+  },
+  {
+    "id": "stress-12",
+    "category": "smudge_digit",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00287,
+      "input_tokens": 980,
+      "output_tokens": 91
+    },
+    "error": null,
+    "latency_s": 3.6946770419890527
+  },
+  {
+    "id": "stress-13",
+    "category": "blur3.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00428,
+      "input_tokens": 980,
+      "output_tokens": 232
+    },
+    "error": null,
+    "latency_s": 7.074297707993537
+  },
+  {
+    "id": "stress-14",
+    "category": "blur4.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00395,
+      "input_tokens": 980,
+      "output_tokens": 199
+    },
+    "error": null,
+    "latency_s": 5.828092167008435
+  },
+  {
+    "id": "stress-15",
+    "category": "blur5.5",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": "asked for clearer photo"
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": "withheld"
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0042699999999999995,
+      "input_tokens": 980,
+      "output_tokens": 231
+    },
+    "error": null,
+    "latency_s": 7.335147083998891
+  },
+  {
+    "id": "stress-16",
+    "category": "smudge_digit",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00286,
+      "input_tokens": 980,
+      "output_tokens": 90
+    },
+    "error": null,
+    "latency_s": 3.702269040979445
+  }
+]

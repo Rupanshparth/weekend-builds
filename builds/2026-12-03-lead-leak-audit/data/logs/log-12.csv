@@ -1,0 +1,36 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C12-017,2026-11-03T12:31,(720) 555-0103,in,answered,349,organic,
+C12-011,2026-11-05T13:05,(214) 555-0170,in,answered,96,direct,
+C12-003,2026-11-05T18:16,(469) 555-0105,in,answered,387,google_lsa,
+C12-014,2026-11-09T18:02,(214) 555-0144,in,answered,341,direct,
+C12-020,2026-11-10T12:40,(720) 555-0108,in,answered,382,google_lsa,
+C12-010,2026-11-10T19:16,(512) 555-0155,in,answered,304,google_ads,
+C12-012,2026-11-11T06:30,(512) 555-0113,in,answered,75,organic,
+C12-005,2026-11-11T07:50,(512) 555-0185,in,answered,120,google_lsa,
+C12-013,2026-11-11T18:06,(602) 555-0185,in,answered,360,organic,
+C12-027,2026-11-13T15:47,(512) 555-0154,in,voicemail,24,organic,"This is regarding your Google Business Profile, your listing may be suspended, call us back to keep your heating and cooling business visible."
+C12-016,2026-11-16T17:13,(469) 555-0110,in,answered,347,yard_sign,
+C12-024,2026-11-17T07:33,(512) 555-0177,in,answered,106,organic,
+C12-029,2026-11-18T19:09,(602) 555-0164,in,voicemail,41,yard_sign,Main line is backing up into the basement shower. Please call as soon as you can.
+C12-025,2026-11-18T19:11,(214) 555-0175,in,voicemail,5,unknown,"Not urgent but whenever you have time, the upstairs bathroom fan is really loud and I want it replaced, and maybe look at the dryer vent too."
+C12-031,2026-11-18T19:30,(469) 555-0143,in,voicemail,5,yard_sign,[inaudible] ... call me back ... [inaudible]
+C12-028,2026-11-19T14:06,(469) 555-0147,in,voicemail,23,unknown,"Calling back about the estimate Mike gave us last week for the new system, we have a question about the financing paperwork you sent."
+C12-004,2026-11-20T08:39,(602) 555-0169,in,answered,107,yard_sign,
+C12-009,2026-11-21T09:14,(720) 555-0102,in,answered,119,yard_sign,
+C12-023,2026-11-22T21:58,(214) 555-0116,in,answered,376,google_lsa,
+C12-026,2026-11-23T10:50,(214) 555-0150,in,voicemail,28,unknown,Do you guys take checks? My technician said I could pay later.
+C12-018,2026-11-23T20:53,(469) 555-0186,in,answered,277,yard_sign,
+C12-008,2026-11-24T06:21,(214) 555-0186,in,answered,563,google_lsa,
+C12-033,2026-11-24T07:16,(469) 555-0128,in,voicemail,40,google_ads,Water heater is leaking all over the garage floor. Need someone asap.
+C12-015,2026-11-25T16:13,(214) 555-0177,in,answered,178,google_ads,
+C12-001,2026-11-25T18:37,(720) 555-0161,in,answered,535,yard_sign,
+C12-006,2026-11-25T20:24,(512) 555-0172,in,answered,494,organic,
+C12-021,2026-11-26T09:54,(602) 555-0180,in,answered,302,direct,
+C12-007,2026-11-26T11:49,(214) 555-0196,in,answered,131,direct,
+C12-019,2026-11-27T20:01,(720) 555-0135,in,answered,366,unknown,
+C12-002,2026-11-29T13:02,(720) 555-0126,in,answered,290,direct,
+C12-032,2026-11-29T15:14,(214) 555-0178,in,voicemail,12,organic,"Hello, I'm calling about the service technician job posting, I have five years of experience."
+C12-032b,2026-11-29T22:10,(214) 555-0178,out,missed,0,,
+C12-030,2026-11-30T11:00,(469) 555-0122,in,voicemail,39,direct,Is the technician still coming between 1 and 3 today? Nobody has shown up yet.
+C12-022,2026-11-30T13:24,(602) 555-0181,in,answered,161,organic,
+C12-030b,2026-11-30T17:12,(469) 555-0122,out,answered,345,,

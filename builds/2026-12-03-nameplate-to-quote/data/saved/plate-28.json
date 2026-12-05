@@ -1,0 +1,18 @@
+{
+ "brand": {
+  "value": "LARKFIELD",
+  "readable": "clear"
+ },
+ "model_number": {
+  "value": "LKF-H42",
+  "readable": "clear"
+ },
+ "serial_number": {
+  "value": null,
+  "readable": "no"
+ },
+ "refrigerant": {
+  "value": "R-22",
+  "readable": "clear"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "doc": "cc-21.pdf",
+ "acceptance_date": null,
+ "acceptance_status": "illegible",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "earnest_money",
+   "event": "earnest_money",
+   "label": "Earnest money deposit due",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "ACCEPTANCE_UNREADABLE",
+     "message": "The Date of Acceptance could not be read with confidence."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.1 Within three (3) business days after the Date of Acceptance, Buyer shall deliver the Earnest Money deposit to the Escrow Agent.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 3,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "ACCEPTANCE_UNREADABLE",
+     "message": "The Date of Acceptance could not be read with confidence."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 10,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "ACCEPTANCE_UNREADABLE",
+     "message": "The Date of Acceptance could not be read with confidence."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.3 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within twenty-one (21) calendar days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 21,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "closing",
+   "event": "closing",
+   "label": "Closing",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-18",
+   "deadline_time": "17:00",
+   "counting_rule": "Date written in the clause, used as written.",
+   "explanation": "Clause gives Fri Dec 18, 2026. No counting, no rolling.",
+   "quote": "4.4 Closing shall take place on or before December 18, 2026.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": null,
+   "unit": "not_applicable",
+   "anchor": "written_date",
+   "verified_in_text_layer": null
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 697,
+  "cost_usd": 0.024204
+ },
+ "latency_s": 12.874178665981162,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.024204
+}

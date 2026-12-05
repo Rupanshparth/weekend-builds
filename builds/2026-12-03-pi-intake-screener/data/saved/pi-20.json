@@ -1,0 +1,16 @@
+{
+ "case_type": "auto",
+ "date_kind": "exact",
+ "incident_date": "2026-11-02",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "previous_only",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "I talked to a lawyer for a free consult about my crash but didn't sign anything.",
+  "Nov 2 2026",
+  "whiplash",
+  "chiropractor 3x a week"
+ ]
+}

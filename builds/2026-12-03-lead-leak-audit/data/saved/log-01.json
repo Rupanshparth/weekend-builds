@@ -1,0 +1,22 @@
+{
+ "C01-021": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C01-023": {
+  "label": "job_request",
+  "reason": "Asks for a quote to install a ductless mini-split."
+ },
+ "C01-020": {
+  "label": "job_request",
+  "reason": "Requests a return visit because the AC stopped cooling again."
+ },
+ "C01-022": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that shut off after grinding."
+ },
+ "C01-024": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat and system failure."
+ }
+}

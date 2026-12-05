@@ -1,0 +1,50 @@
+{
+ "C02-037": {
+  "label": "job_request",
+  "reason": "Landlord requests heating repair at a rental unit this week."
+ },
+ "C02-040": {
+  "label": "status_question",
+  "reason": "Caller wants to confirm an existing Friday appointment."
+ },
+ "C02-035": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a service request."
+ },
+ "C02-042": {
+  "label": "job_request",
+  "reason": "Landlord requests heating repair at a rental unit this week."
+ },
+ "C02-038": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency pitches lead generation services."
+ },
+ "C02-041": {
+  "label": "job_request",
+  "reason": "Caller requests prewinter maintenance on two systems."
+ },
+ "C02-039": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a service request."
+ },
+ "C02-032": {
+  "label": "not_a_lead",
+  "reason": "Parts supplier offers to restock filters or coils."
+ },
+ "C02-031": {
+  "label": "job_request",
+  "reason": "Landlord requests heating repair at a rental unit this week."
+ },
+ "C02-036": {
+  "label": "job_request",
+  "reason": "Caller requests a quote for tankless water heater installation."
+ },
+ "C02-034": {
+  "label": "not_a_lead",
+  "reason": "Caller pitches lower merchant processing fees."
+ },
+ "C02-043": {
+  "label": "job_request",
+  "reason": "Caller requests a quote to replace an aging AC unit."
+ }
+}

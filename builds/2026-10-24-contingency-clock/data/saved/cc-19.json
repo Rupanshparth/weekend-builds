@@ -1,0 +1,81 @@
+{
+ "doc": "cc-19.pdf",
+ "acceptance_date": null,
+ "acceptance_status": "blank",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs)    ________________________",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "NO_ACCEPTANCE_DATE",
+     "message": "The Date of Acceptance is blank, so nothing can be counted."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 10,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "NO_ACCEPTANCE_DATE",
+     "message": "The Date of Acceptance is blank, so nothing can be counted."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within twenty-one (21) calendar days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 21,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "closing",
+   "event": "closing",
+   "label": "Closing",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-18",
+   "deadline_time": "17:00",
+   "counting_rule": "Date written in the clause, used as written.",
+   "explanation": "Clause gives Fri Dec 18, 2026. No counting, no rolling.",
+   "quote": "4.3 Closing shall take place on or before December 18, 2026.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": null,
+   "unit": "not_applicable",
+   "anchor": "written_date",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 498,
+  "cost_usd": 0.022213999999999998
+ },
+ "latency_s": 6.736068250029348,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.022213999999999998
+}

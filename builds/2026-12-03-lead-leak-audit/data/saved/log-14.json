@@ -1,0 +1,38 @@
+{
+ "C14-020": {
+  "label": "job_request",
+  "reason": "Requests someone to repair a leaking restroom sink."
+ },
+ "C14-027": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller states the purpose."
+ },
+ "C14-022": {
+  "label": "not_a_lead",
+  "reason": "Sales pitch for merchant processing services."
+ },
+ "C14-021": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a service request."
+ },
+ "C14-024": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat."
+ },
+ "C14-026": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification solicitation."
+ },
+ "C14-023": {
+  "label": "job_request",
+  "reason": "Requests a quote for tankless water heater installation."
+ },
+ "C14-028": {
+  "label": "unclear",
+  "reason": "Callback requested, but the purpose is inaudible."
+ },
+ "C14-025": {
+  "label": "not_a_lead",
+  "reason": "Wrong number; caller was trying to reach a pharmacy."
+ }
+}

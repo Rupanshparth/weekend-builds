@@ -1,0 +1,38 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C08-007,2026-11-01T07:06,(469) 555-0131,in,answered,573,organic,
+C08-028,2026-11-01T18:35,(720) 555-0189,in,voicemail,9,yard_sign,Need a price for a new tankless water heater install. Thanks.
+C08-019,2026-11-01T18:52,(512) 555-0159,in,answered,217,unknown,
+C08-004,2026-11-03T14:15,(469) 555-0172,in,answered,94,yard_sign,
+C08-028b,2026-11-03T23:35,(720) 555-0189,out,answered,287,,
+C08-026,2026-11-04T16:10,(469) 555-0127,in,voicemail,11,unknown,This is an important message about your business listing. Press one to speak to a verification specialist.
+C08-026b,2026-11-05T01:45,(469) 555-0127,out,answered,183,,
+C08-025,2026-11-05T12:32,(214) 555-0121,in,voicemail,0,yard_sign,
+C08-025b,2026-11-07T11:32,(214) 555-0121,out,answered,281,,
+C08-016,2026-11-07T13:16,(512) 555-0181,in,answered,477,yard_sign,
+C08-006,2026-11-08T12:43,(720) 555-0188,in,answered,511,google_ads,
+C08-015,2026-11-08T19:36,(720) 555-0157,in,answered,155,direct,
+C08-021,2026-11-09T20:21,(602) 555-0150,in,answered,400,yard_sign,
+C08-020,2026-11-09T20:49,(469) 555-0109,in,answered,597,organic,
+C08-030,2026-11-11T15:01,(720) 555-0184,in,voicemail,10,google_lsa,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C08-030b,2026-11-11T18:37,(720) 555-0184,out,answered,158,,
+C08-009,2026-11-12T11:48,(512) 555-0179,in,answered,442,google_lsa,
+C08-017,2026-11-12T19:17,(512) 555-0163,in,answered,416,unknown,
+C08-013,2026-11-13T07:48,(469) 555-0100,in,answered,127,google_lsa,
+C08-001,2026-11-13T08:40,(214) 555-0186,in,answered,292,google_ads,
+C08-008,2026-11-13T19:11,(602) 555-0110,in,answered,500,organic,
+C08-012,2026-11-15T07:27,(602) 555-0152,in,answered,73,organic,
+C08-002,2026-11-18T21:16,(720) 555-0107,in,answered,224,yard_sign,
+C08-031,2026-11-19T11:32,(602) 555-0135,in,voicemail,46,unknown,This is an important message about your business listing. Press one to speak to a verification specialist.
+C08-014,2026-11-21T08:27,(512) 555-0188,in,answered,409,direct,
+C08-023,2026-11-23T08:22,(214) 555-0193,in,missed,0,organic,
+C08-022,2026-11-23T12:33,(720) 555-0120,in,answered,142,direct,
+C08-003,2026-11-23T21:36,(720) 555-0170,in,answered,510,organic,
+C08-005,2026-11-24T16:45,(214) 555-0127,in,answered,518,google_lsa,
+C08-010,2026-11-25T09:24,(214) 555-0165,in,answered,384,direct,
+C08-024,2026-11-25T14:56,(512) 555-0134,in,voicemail,41,unknown,"Sorry, wrong number, I was trying to reach the pharmacy."
+C08-029,2026-11-26T06:49,(602) 555-0120,in,voicemail,15,google_ads,"Hi, the tech was here Tuesday, just calling to ask when the part will be in."
+C08-029b,2026-11-26T08:18,(602) 555-0120,out,answered,88,,
+C08-018,2026-11-28T10:32,(512) 555-0190,in,answered,119,direct,
+C08-011,2026-11-28T11:24,(512) 555-0161,in,answered,375,direct,
+C08-027,2026-11-29T11:18,(214) 555-0102,in,voicemail,9,yard_sign,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C08-027b,2026-11-29T19:17,(214) 555-0102,out,answered,272,,

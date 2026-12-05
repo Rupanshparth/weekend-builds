@@ -1,0 +1,1 @@
+re-frozen at 2026-12-02T19:17:42Z after label change logged in LEARNINGS.md (first freeze before any model call)

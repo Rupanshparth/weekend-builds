@@ -1,0 +1,14 @@
+{
+ "case_type": "slip_fall",
+ "date_kind": "exact",
+ "incident_date": "2026-11-29",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": true,
+ "language": "en",
+ "quotes": [
+  "Nov 29 2026",
+  "cut my head open, 10 staples"
+ ]
+}

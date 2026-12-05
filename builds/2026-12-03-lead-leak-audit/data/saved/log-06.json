@@ -1,0 +1,22 @@
+{
+ "C06-031": {
+  "label": "status_question",
+  "reason": "Asks whether checks are accepted for a deferred payment."
+ },
+ "C06-030": {
+  "label": "job_request",
+  "reason": "Requests a return visit because the AC stopped cooling again."
+ },
+ "C06-029": {
+  "label": "job_request",
+  "reason": "Requests bathroom fan replacement and possibly a dryer vent inspection."
+ },
+ "C06-032": {
+  "label": "unclear",
+  "reason": "Refers to a prior conversation without stating the purpose."
+ },
+ "C06-034": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a backed-up sink and broken disposal."
+ }
+}

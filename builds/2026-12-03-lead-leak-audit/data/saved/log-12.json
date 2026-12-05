@@ -1,0 +1,38 @@
+{
+ "C12-027": {
+  "label": "not_a_lead",
+  "reason": "Business listing solicitation, not a request for service."
+ },
+ "C12-029": {
+  "label": "job_request",
+  "reason": "Requests urgent help with a main line backup."
+ },
+ "C12-025": {
+  "label": "job_request",
+  "reason": "Wants the bathroom fan replaced and dryer vent checked."
+ },
+ "C12-031": {
+  "label": "unclear",
+  "reason": "Only the callback request is audible."
+ },
+ "C12-028": {
+  "label": "status_question",
+  "reason": "Asks about financing paperwork already sent for an existing estimate."
+ },
+ "C12-026": {
+  "label": "status_question",
+  "reason": "Asks whether checks are accepted for completed service."
+ },
+ "C12-033": {
+  "label": "job_request",
+  "reason": "Needs urgent service for a leaking water heater."
+ },
+ "C12-032": {
+  "label": "not_a_lead",
+  "reason": "Calling about a service technician job opening."
+ },
+ "C12-030": {
+  "label": "status_question",
+  "reason": "Checks whether the technician is still coming as scheduled."
+ }
+}

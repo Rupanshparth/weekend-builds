@@ -1,0 +1,18 @@
+{
+ "brand": {
+  "value": "CORVALE",
+  "readable": "clear"
+ },
+ "model_number": {
+  "value": "CVL16E",
+  "readable": "clear"
+ },
+ "serial_number": {
+  "value": null,
+  "readable": "no"
+ },
+ "refrigerant": {
+  "value": "R-410A",
+  "readable": "clear"
+ }
+}

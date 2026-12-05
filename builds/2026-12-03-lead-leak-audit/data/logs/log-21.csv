@@ -1,0 +1,44 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C21-022,2026-11-01T14:16,(512) 555-0145,in,voicemail,45,unknown,"Hi there, we're a recruiting firm with qualified HVAC technicians ready to start, call us back."
+C21-022b,2026-11-01T15:18,(512) 555-0145,out,answered,193,,
+C21-025,2026-11-01T16:17,(720) 555-0183,in,voicemail,32,organic,Yes hi I'm calling about the... sorry my kid is... I'll call back
+C21-016,2026-11-01T17:32,(469) 555-0180,in,answered,300,unknown,
+C21-020,2026-11-01T19:19,(602) 555-0182,in,answered,148,yard_sign,
+C21-013,2026-11-02T18:17,(512) 555-0172,in,answered,69,yard_sign,
+C21-035,2026-11-04T14:13,(469) 555-0150,in,voicemail,43,unknown,"Hi, the tech was here Tuesday, just calling to ask when the part will be in."
+C21-035b,2026-11-04T14:37,(469) 555-0150,out,answered,133,,
+C21-011,2026-11-05T09:58,(512) 555-0164,in,answered,482,google_ads,
+C21-028,2026-11-05T12:23,(602) 555-0109,in,voicemail,0,google_ads,
+C21-028b,2026-11-05T13:12,(602) 555-0109,out,answered,396,,
+C21-021,2026-11-06T12:08,(602) 555-0116,in,answered,392,direct,
+C21-007,2026-11-06T12:09,(512) 555-0109,in,answered,427,google_ads,
+C21-017,2026-11-08T07:24,(602) 555-0199,in,answered,502,yard_sign,
+C21-001,2026-11-08T10:24,(720) 555-0154,in,answered,249,unknown,
+C21-015,2026-11-08T21:06,(512) 555-0147,in,answered,456,google_ads,
+C21-003,2026-11-09T14:29,(469) 555-0188,in,answered,524,organic,
+C21-018,2026-11-10T21:22,(720) 555-0114,in,answered,246,google_lsa,
+C21-012,2026-11-14T19:57,(214) 555-0157,in,answered,574,unknown,
+C21-009,2026-11-15T13:59,(214) 555-0189,in,answered,240,direct,
+C21-027,2026-11-16T06:25,(720) 555-0137,in,voicemail,12,direct,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C21-033,2026-11-16T10:05,(469) 555-0145,in,voicemail,31,google_ads,Looking for someone to do a maintenance tune-up on two systems before winter. Call me back please.
+C21-033b,2026-11-16T17:03,(469) 555-0145,out,missed,0,,
+C21-024,2026-11-17T18:52,(602) 555-0136,in,voicemail,46,organic,"I'm the office manager at a dental practice, our restroom sink is leaking under the cabinet, can you send someone?"
+C21-024b,2026-11-17T22:56,(602) 555-0136,out,answered,306,,
+C21-034,2026-11-19T20:59,(720) 555-0117,in,voicemail,43,organic,Water heater is leaking all over the garage floor. Need someone asap.
+C21-031,2026-11-20T13:14,(214) 555-0110,in,voicemail,43,direct,Toilet is running constantly and there's water around the base. Would like to book a visit.
+C21-034b,2026-11-21T06:59,(720) 555-0117,out,answered,138,,
+C21-029,2026-11-21T08:46,(214) 555-0152,in,missed,0,google_ads,
+C21-030,2026-11-21T21:06,(512) 555-0175,in,voicemail,19,organic,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C21-036,2026-11-22T09:04,(720) 555-0187,in,voicemail,10,google_ads,Main line is backing up into the basement shower. Please call as soon as you can.
+C21-006,2026-11-22T11:02,(602) 555-0126,in,answered,164,yard_sign,
+C21-005,2026-11-22T17:18,(214) 555-0176,in,answered,239,unknown,
+C21-026,2026-11-22T18:04,(469) 555-0164,in,voicemail,22,yard_sign,Hello? Hello?
+C21-004,2026-11-23T17:50,(214) 555-0165,in,answered,449,google_lsa,
+C21-032,2026-11-25T06:04,(469) 555-0187,in,voicemail,12,yard_sign,Main line is backing up into the basement shower. Please call as soon as you can.
+C21-019,2026-11-25T10:40,(469) 555-0168,in,answered,478,google_lsa,
+C21-010,2026-11-25T12:51,(214) 555-0108,in,answered,105,direct,
+C21-008,2026-11-27T06:24,(512) 555-0149,in,answered,508,google_lsa,
+C21-014,2026-11-27T10:20,(602) 555-0120,in,answered,60,google_ads,
+C21-023,2026-11-27T18:57,(214) 555-0158,in,voicemail,24,unknown,Calling about the thing we talked about
+C21-023b,2026-11-28T02:18,(214) 555-0158,out,missed,0,,
+C21-002,2026-11-28T14:24,(214) 555-0139,in,answered,372,yard_sign,

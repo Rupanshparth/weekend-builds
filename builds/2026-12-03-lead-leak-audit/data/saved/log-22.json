@@ -1,0 +1,38 @@
+{
+ "C22-022": {
+  "label": "job_request",
+  "reason": "Requests same-day service for a furnace blowing cold air."
+ },
+ "C22-023": {
+  "label": "not_a_lead",
+  "reason": "A parts supplier is offering to restock filters or coils."
+ },
+ "C22-018": {
+  "label": "not_a_lead",
+  "reason": "The county permit office is returning an inspection scheduling call."
+ },
+ "C22-021": {
+  "label": "job_request",
+  "reason": "Requests heating repair for a rental unit this week."
+ },
+ "C22-026": {
+  "label": "job_request",
+  "reason": "Wants to book service for a running, leaking toilet."
+ },
+ "C22-020": {
+  "label": "job_request",
+  "reason": "Requests a prewinter maintenance tune-up for two systems."
+ },
+ "C22-024": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C22-025": {
+  "label": "unclear",
+  "reason": "The message cuts off before the caller states their purpose."
+ },
+ "C22-027": {
+  "label": "job_request",
+  "reason": "Requests heating repair for a rental unit this week."
+ }
+}

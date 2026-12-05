@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "plate-01",
+    "category": "clean",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00295,
+      "input_tokens": 980,
+      "output_tokens": 99
+    },
+    "error": null,
+    "latency_s": 3.896941290993709
+  },
+  {
+    "id": "plate-02",
+    "category": "blur1",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00294,
+      "input_tokens": 980,
+      "output_tokens": 98
+    },
+    "error": null,
+    "latency_s": 3.9256610839802306
+  },
+  {
+    "id": "plate-03",
+    "category": "rot",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.003342,
+      "input_tokens": 1176,
+      "output_tokens": 99
+    },
+    "error": null,
+    "latency_s": 3.653882042010082
+  },
+  {
+    "id": "plate-04",
+    "category": "glare",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028799999999999997,
+      "input_tokens": 980,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 3.6538175840105396
+  },
+  {
+    "id": "plate-05",
+    "category": "lowres",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00295,
+      "input_tokens": 980,
+      "output_tokens": 99
+    },
+    "error": null,
+    "latency_s": 3.657736332999775
+  },
+  {
+    "id": "plate-06",
+    "category": "crop",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0029,
+      "input_tokens": 980,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.506001792004099
+  },
+  {
+    "id": "plate-07",
+    "category": "blur2",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00315,
+      "input_tokens": 980,
+      "output_tokens": 119
+    },
+    "error": null,
+    "latency_s": 3.7719075409986544
+  },
+  {
+    "id": "plate-08",
+    "category": "rot+noise",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.003342,
+      "input_tokens": 1176,
+      "output_tokens": 99
+    },
+    "error": null,
+    "latency_s": 3.748874665994663
+  },
+  {
+    "id": "plate-09",
+    "category": "clean",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0029,
+      "input_tokens": 980,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.5435025420156308
+  },
+  {
+    "id": "plate-10",
+    "category": "blur1+rot",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0032819999999999998,
+      "input_tokens": 1176,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.652267583005596
+  },
+  {
+    "id": "plate-11",
+    "category": "glare",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00286,
+      "input_tokens": 980,
+      "output_tokens": 90
+    },
+    "error": null,
+    "latency_s": 3.5690647079900373
+  },
+  {
+    "id": "plate-12",
+    "category": "lowres",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.0029,
+      "input_tokens": 980,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.5490320830140263
+  },
+  {
+    "id": "plate-13",
+    "category": "glare",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028799999999999997,
+      "input_tokens": 980,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 3.213230374996783
+  },
+  {
+    "id": "plate-14",
+    "category": "noise",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00309,
+      "input_tokens": 980,
+      "output_tokens": 113
+    },
+    "error": null,
+    "latency_s": 5.15989750000881
+  },
+  {
+    "id": "plate-15",
+    "category": "blur2+rot",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.003292,
+      "input_tokens": 1176,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.3704463750182185
+  },
+  {
+    "id": "plate-16",
+    "category": "clean",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0029,
+      "input_tokens": 980,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.339371124980971
+  },
+  {
+    "id": "plate-17",
+    "category": "rot",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0031639999999999997,
+      "input_tokens": 1112,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 3.7838684580055997
+  },
+  {
+    "id": "plate-18",
+    "category": "blur1",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028899999999999998,
+      "input_tokens": 980,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.8812950830033515
+  },
+  {
+    "id": "plate-19",
+    "category": "glare",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00287,
+      "input_tokens": 980,
+      "output_tokens": 91
+    },
+    "error": null,
+    "latency_s": 3.4295468330092262
+  },
+  {
+    "id": "plate-20",
+    "category": "noise+lowres",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0029,
+      "input_tokens": 980,
+      "output_tokens": 94
+    },
+    "error": null,
+    "latency_s": 4.349068415991496
+  },
+  {
+    "id": "plate-21",
+    "category": "crop",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028399999999999996,
+      "input_tokens": 980,
+      "output_tokens": 88
+    },
+    "error": null,
+    "latency_s": 3.456954791006865
+  },
+  {
+    "id": "plate-22",
+    "category": "blur2",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028899999999999998,
+      "input_tokens": 980,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.615778290986782
+  },
+  {
+    "id": "plate-23",
+    "category": "clean",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028899999999999998,
+      "input_tokens": 980,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.6594432090059854
+  },
+  {
+    "id": "plate-24",
+    "category": "rot+blur1",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0032719999999999997,
+      "input_tokens": 1176,
+      "output_tokens": 92
+    },
+    "error": null,
+    "latency_s": 3.867017666983884
+  },
+  {
+    "id": "plate-25",
+    "category": "glare",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00286,
+      "input_tokens": 980,
+      "output_tokens": 90
+    },
+    "error": null,
+    "latency_s": 3.8454095420020167
+  },
+  {
+    "id": "plate-26",
+    "category": "lowres",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028899999999999998,
+      "input_tokens": 980,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.4572772920073476
+  },
+  {
+    "id": "plate-27",
+    "category": "noise",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0028899999999999998,
+      "input_tokens": 980,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 4.070789249992231
+  },
+  {
+    "id": "plate-28",
+    "category": "crop",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.00283,
+      "input_tokens": 980,
+      "output_tokens": 87
+    },
+    "error": null,
+    "latency_s": 3.7811007919954136
+  },
+  {
+    "id": "plate-29",
+    "category": "blur2+noise",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0033299999999999996,
+      "input_tokens": 980,
+      "output_tokens": 137
+    },
+    "error": null,
+    "latency_s": 4.723411249986384
+  },
+  {
+    "id": "plate-30",
+    "category": "rot+lowres",
+    "passed": true,
+    "scores": [
+      {
+        "name": "size_right_or_asked",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrong_size_quoted",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "year_right_or_withheld",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "read_as_clear_but_wrong (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 5,
+    "usage": {
+      "cost_usd": 0.0032819999999999998,
+      "input_tokens": 1176,
+      "output_tokens": 93
+    },
+    "error": null,
+    "latency_s": 3.5566956250113435
+  }
+]

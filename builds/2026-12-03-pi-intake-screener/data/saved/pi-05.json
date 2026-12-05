@@ -1,0 +1,15 @@
+{
+ "case_type": "dog_bite",
+ "date_kind": "exact",
+ "incident_date": "2026-11-22",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "Nov 22 2026",
+  "Neighbor's dog bit my hand",
+  "Needed 6 stitches at the ER."
+ ]
+}

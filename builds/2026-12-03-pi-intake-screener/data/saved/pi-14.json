@@ -1,0 +1,14 @@
+{
+ "case_type": "med_mal",
+ "date_kind": "relative_vague",
+ "incident_date": null,
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "in September",
+  "I've been in pain since."
+ ]
+}

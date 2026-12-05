@@ -1,0 +1,50 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C17-019,2026-11-01T07:34,(512) 555-0130,in,answered,518,google_ads,
+C17-035,2026-11-02T09:05,(602) 555-0159,in,voicemail,34,google_ads,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C17-007,2026-11-02T18:08,(602) 555-0119,in,answered,91,unknown,
+C17-029,2026-11-02T19:10,(720) 555-0157,in,voicemail,6,organic,"Hi, the tech was here Tuesday, just calling to ask when the part will be in."
+C17-028,2026-11-03T06:49,(469) 555-0158,in,answered,307,google_ads,
+C17-004,2026-11-04T11:18,(602) 555-0189,in,answered,586,yard_sign,
+C17-005,2026-11-04T15:53,(602) 555-0116,in,answered,199,yard_sign,
+C17-025,2026-11-04T17:21,(602) 555-0107,in,answered,411,yard_sign,
+C17-035b,2026-11-05T03:05,(602) 555-0159,out,answered,121,,
+C17-013,2026-11-05T08:08,(720) 555-0146,in,answered,97,yard_sign,
+C17-032,2026-11-05T13:27,(512) 555-0111,in,voicemail,30,organic,"Hi, our furnace is blowing cold air and it's 40 degrees in the house. Can someone come out today? Call me back."
+C17-032b,2026-11-05T17:11,(512) 555-0111,out,missed,0,,
+C17-006,2026-11-07T18:21,(469) 555-0160,in,answered,371,yard_sign,
+C17-011,2026-11-08T18:50,(214) 555-0106,in,answered,157,yard_sign,
+C17-008,2026-11-09T10:17,(720) 555-0183,in,answered,466,direct,
+C17-040,2026-11-09T14:04,(214) 555-0118,in,voicemail,46,google_lsa,Water heater is leaking all over the garage floor. Need someone asap.
+C17-016,2026-11-11T12:09,(469) 555-0116,in,answered,318,yard_sign,
+C17-039,2026-11-11T18:49,(720) 555-0123,in,voicemail,15,organic,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C17-033,2026-11-12T20:39,(512) 555-0198,in,voicemail,17,organic,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C17-033b,2026-11-13T03:13,(512) 555-0198,out,answered,232,,
+C17-034,2026-11-13T10:58,(512) 555-0194,in,voicemail,18,direct,"Hi, this is Dana with a parts supplier, calling to see if you need any filters or coils restocked this month."
+C17-037,2026-11-13T11:11,(469) 555-0177,in,voicemail,13,google_lsa,Water heater is leaking all over the garage floor. Need someone asap.
+C17-041,2026-11-15T09:22,(720) 555-0175,in,voicemail,43,google_ads,This is an important message about your business listing. Press one to speak to a verification specialist.
+C17-041b,2026-11-15T16:11,(720) 555-0175,out,answered,353,,
+C17-017,2026-11-15T19:59,(214) 555-0168,in,answered,224,yard_sign,
+C17-034b,2026-11-15T22:58,(512) 555-0194,out,answered,133,,
+C17-026,2026-11-16T08:45,(512) 555-0133,in,answered,600,organic,
+C17-002,2026-11-17T07:10,(469) 555-0197,in,answered,97,google_lsa,
+C17-020,2026-11-18T10:17,(469) 555-0150,in,answered,347,google_lsa,
+C17-036,2026-11-18T11:22,(512) 555-0162,in,voicemail,11,google_lsa,"Hello, I'm calling about the service technician job posting, I have five years of experience."
+C17-001,2026-11-18T12:01,(512) 555-0164,in,answered,408,direct,
+C17-036b,2026-11-18T14:19,(512) 555-0162,out,answered,104,,
+C17-018,2026-11-19T08:51,(512) 555-0188,in,answered,242,google_ads,
+C17-012,2026-11-19T17:08,(214) 555-0129,in,answered,532,direct,
+C17-027,2026-11-19T18:34,(720) 555-0170,in,answered,163,google_lsa,
+C17-030,2026-11-20T17:01,(469) 555-0163,in,voicemail,37,yard_sign,Hi yeah this is about the uh
+C17-030b,2026-11-21T00:16,(469) 555-0163,out,missed,0,,
+C17-021,2026-11-21T11:18,(602) 555-0122,in,answered,529,google_lsa,
+C17-014,2026-11-22T11:06,(214) 555-0120,in,answered,366,direct,
+C17-023,2026-11-23T07:21,(512) 555-0116,in,answered,145,unknown,
+C17-003,2026-11-23T11:05,(602) 555-0162,in,answered,578,google_lsa,
+C17-010,2026-11-23T21:13,(214) 555-0158,in,answered,555,google_lsa,
+C17-022,2026-11-24T16:33,(214) 555-0156,in,answered,564,google_ads,
+C17-038,2026-11-27T08:07,(602) 555-0192,in,voicemail,12,unknown,Final notice regarding your vehicle's extended warranty.
+C17-009,2026-11-27T21:40,(720) 555-0102,in,answered,149,yard_sign,
+C17-031,2026-11-28T17:01,(469) 555-0185,in,voicemail,21,unknown,Just wanted to confirm my appointment for Friday.
+C17-031b,2026-11-28T18:46,(469) 555-0185,out,missed,0,,
+C17-024,2026-11-28T21:39,(720) 555-0139,in,answered,396,google_lsa,
+C17-015,2026-11-30T18:08,(469) 555-0193,in,answered,223,yard_sign,

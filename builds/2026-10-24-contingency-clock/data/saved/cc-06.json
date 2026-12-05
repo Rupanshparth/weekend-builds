@@ -1,0 +1,71 @@
+{
+ "doc": "cc-06.pdf",
+ "acceptance_date": "2027-01-11",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs)    January 11, 2027",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "earnest_money",
+   "event": "earnest_money",
+   "label": "Earnest money deposit due",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2027-01-13",
+   "deadline_time": "17:00",
+   "counting_rule": "2 business days after acceptance (Mon Jan 11)",
+   "explanation": "Business day 2 after acceptance.",
+   "quote": "4.1 Within two (2) business days after the Date of Acceptance, Buyer shall deliver the Earnest Money deposit to the Escrow Agent.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 2,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2027-01-19",
+   "deadline_time": "17:00",
+   "counting_rule": "5 business days after acceptance (Mon Jan 11)",
+   "explanation": "Business day 5 after acceptance. Skipped: Sat Jan 16, Sun Jan 17, Mon Jan 18 (Martin Luther King Jr. Day). A plain 5-day count would give Sat Jan 16.",
+   "quote": "4.2 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than five (5) business days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 5,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2027-01-21",
+   "deadline_time": "17:00",
+   "counting_rule": "7 business days after acceptance (Mon Jan 11)",
+   "explanation": "Business day 7 after acceptance. Skipped: Sat Jan 16, Sun Jan 17, Mon Jan 18 (Martin Luther King Jr. Day). A plain 7-day count would give Mon Jan 18.",
+   "quote": "4.3 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within seven (7) business days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 7,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 366,
+  "cost_usd": 0.020894
+ },
+ "latency_s": 5.060240082966629,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.020894
+}

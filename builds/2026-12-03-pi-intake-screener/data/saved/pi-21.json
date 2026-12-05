@@ -1,0 +1,14 @@
+{
+ "case_type": "slip_fall",
+ "date_kind": "exact",
+ "incident_date": "2025-01-15",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "Jan 15 2025",
+  "Torn ACL, surgery done."
+ ]
+}

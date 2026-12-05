@@ -1,0 +1,45 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C09-025,2026-11-01T13:34,(720) 555-0102,in,voicemail,16,organic,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C09-018,2026-11-01T20:52,(602) 555-0190,in,answered,69,direct,
+C09-036,2026-11-02T13:30,(720) 555-0103,in,voicemail,15,yard_sign,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C09-011,2026-11-03T11:07,(469) 555-0191,in,answered,129,unknown,
+C09-009,2026-11-04T14:11,(602) 555-0179,in,answered,548,yard_sign,
+C09-005,2026-11-05T07:24,(469) 555-0111,in,answered,402,yard_sign,
+C09-010,2026-11-06T07:41,(512) 555-0157,in,answered,322,unknown,
+C09-037,2026-11-07T07:36,(512) 555-0171,in,voicemail,30,google_lsa,Looking for someone to do a maintenance tune-up on two systems before winter. Call me back please.
+C09-031,2026-11-07T14:01,(512) 555-0174,in,voicemail,6,organic,Looking for someone to do a maintenance tune-up on two systems before winter. Call me back please.
+C09-030,2026-11-08T16:50,(720) 555-0142,in,voicemail,43,yard_sign,"Hello, I'm calling about the service technician job posting, I have five years of experience."
+C09-024,2026-11-11T07:09,(512) 555-0180,in,voicemail,36,unknown,Hi yeah this is about the uh
+C09-024b,2026-11-11T13:25,(512) 555-0180,out,missed,0,,
+C09-021,2026-11-12T10:34,(512) 555-0145,in,voicemail,35,unknown,"Hi there, we're a recruiting firm with qualified HVAC technicians ready to start, call us back."
+C09-008,2026-11-12T17:13,(602) 555-0158,in,answered,310,yard_sign,
+C09-026,2026-11-13T10:56,(720) 555-0117,in,voicemail,41,google_lsa,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C09-023,2026-11-13T11:30,(512) 555-0106,in,voicemail,44,yard_sign,"I'm the office manager at a dental practice, our restroom sink is leaking under the cabinet, can you send someone?"
+C09-023b,2026-11-13T12:59,(512) 555-0106,out,answered,364,,
+C09-003,2026-11-13T16:37,(602) 555-0142,in,answered,300,yard_sign,
+C09-033,2026-11-15T08:08,(214) 555-0162,in,voicemail,39,google_ads,Hi yeah this is about the uh
+C09-028,2026-11-15T16:22,(512) 555-0104,in,voicemail,12,google_lsa,This is a courtesy call about lowering your merchant processing fees.
+C09-028b,2026-11-15T19:21,(512) 555-0104,out,answered,227,,
+C09-029,2026-11-16T09:03,(720) 555-0189,in,voicemail,39,organic,"Calling about my invoice, I think I was charged twice."
+C09-029b,2026-11-16T13:05,(720) 555-0189,out,answered,289,,
+C09-020,2026-11-16T16:25,(469) 555-0148,in,voicemail,30,organic,Calling about the thing we talked about
+C09-001,2026-11-17T10:56,(720) 555-0135,in,answered,376,yard_sign,
+C09-027,2026-11-19T08:49,(469) 555-0175,in,voicemail,26,google_ads,Toilet is running constantly and there's water around the base. Would like to book a visit.
+C09-022,2026-11-19T11:25,(720) 555-0173,in,voicemail,40,organic,"Calling for my neighbor, she's 82 and her heat is out, she asked me to call. Her number is the same as mine, call me."
+C09-022b,2026-11-19T13:01,(720) 555-0173,out,answered,364,,
+C09-019,2026-11-19T21:00,(512) 555-0176,in,answered,181,google_lsa,
+C09-035,2026-11-20T17:09,(214) 555-0158,in,voicemail,9,organic,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C09-035b,2026-11-20T21:33,(214) 555-0158,out,answered,144,,
+C09-027b,2026-11-22T07:49,(469) 555-0175,out,answered,158,,
+C09-034,2026-11-23T20:06,(602) 555-0192,in,voicemail,27,organic,"Hi, the tech was here Tuesday, just calling to ask when the part will be in."
+C09-016,2026-11-24T08:38,(512) 555-0159,in,answered,172,google_ads,
+C09-002,2026-11-24T17:59,(512) 555-0169,in,answered,592,organic,
+C09-007,2026-11-24T18:08,(214) 555-0115,in,answered,302,google_ads,
+C09-032,2026-11-26T17:26,(720) 555-0152,in,voicemail,21,organic,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C09-015,2026-11-27T19:34,(602) 555-0150,in,answered,577,google_ads,
+C09-006,2026-11-28T19:23,(602) 555-0134,in,answered,522,unknown,
+C09-014,2026-11-28T21:30,(214) 555-0191,in,answered,562,direct,
+C09-017,2026-11-29T10:07,(602) 555-0105,in,answered,171,google_lsa,
+C09-004,2026-11-29T18:13,(512) 555-0122,in,answered,348,google_ads,
+C09-012,2026-11-30T07:08,(469) 555-0102,in,answered,112,organic,
+C09-013,2026-11-30T18:53,(214) 555-0104,in,answered,139,organic,

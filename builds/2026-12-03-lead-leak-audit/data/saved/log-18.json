@@ -1,0 +1,26 @@
+{
+ "C18-033": {
+  "label": "not_a_lead",
+  "reason": "Business listing suspension pitch, not a service request."
+ },
+ "C18-032": {
+  "label": "job_request",
+  "reason": "Requests a return visit to fix recurring AC trouble."
+ },
+ "C18-030": {
+  "label": "status_question",
+  "reason": "Reports a drill the technician left behind."
+ },
+ "C18-034": {
+  "label": "job_request",
+  "reason": "Wants a furnace installed at their mother's house."
+ },
+ "C18-035": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a backed-up sink and jammed disposal."
+ },
+ "C18-031": {
+  "label": "job_request",
+  "reason": "Requests a second opinion and quote for a new AC."
+ }
+}

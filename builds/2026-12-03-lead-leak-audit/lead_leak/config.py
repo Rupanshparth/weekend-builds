@@ -1,0 +1,27 @@
+"""Paths, model name, prices, audit settings. Overridable from .env."""
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
+
+MODEL = os.getenv("LL_MODEL", "gpt-6.2-sol")
+BUDGET_USD = float(os.getenv("LL_BUDGET_USD", "5"))
+
+# USD per 1M tokens, copied from https://developers.openai.com/api/docs/pricing on 2026-12-03
+# (standard tier, <=272K input tokens). Re-check before trusting the cost column.
+PRICE_DATE = "2026-12-03"
+PRICES = {
+    "gpt-6.2-sol": (2.00, 10.00),
+    "gpt-6-sol": (2.00, 10.00),
+    "gpt-6-luna": (0.10, 0.50),
+}
+IN_PER_MTOK, OUT_PER_MTOK = PRICES.get(MODEL, (2.00, 10.00))
+
+CALLBACK_WINDOW_H = float(os.getenv("LL_CALLBACK_WINDOW_H", "24"))
+
+USAGE_CSV = ROOT / "logs" / "usage.csv"
+USAGE_FIELDS = ["ts", "run_id", "log", "model", "calls_sent", "input_tokens", "output_tokens",
+                "cost_usd", "latency_s", "error"]

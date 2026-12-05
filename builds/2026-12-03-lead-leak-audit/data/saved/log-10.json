@@ -1,0 +1,38 @@
+{
+ "C10-025": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C10-029": {
+  "label": "job_request",
+  "reason": "Requests a quote for tankless water heater installation."
+ },
+ "C10-028": {
+  "label": "unclear",
+  "reason": "Greeting only; no purpose stated."
+ },
+ "C10-030": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C10-023": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency is pitching lead generation services."
+ },
+ "C10-024": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C10-026": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller states the purpose."
+ },
+ "C10-022": {
+  "label": "job_request",
+  "reason": "Requests bathroom fan replacement and possibly a dryer vent check."
+ },
+ "C10-031": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate charge on an existing invoice."
+ }
+}

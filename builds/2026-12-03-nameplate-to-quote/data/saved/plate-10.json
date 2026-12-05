@@ -1,0 +1,18 @@
+{
+ "brand": {
+  "value": "BELLHAVEN AIR",
+  "readable": "clear"
+ },
+ "model_number": {
+  "value": "BH024R",
+  "readable": "clear"
+ },
+ "serial_number": {
+  "value": "B2006779705",
+  "readable": "clear"
+ },
+ "refrigerant": {
+  "value": "R-22",
+  "readable": "clear"
+ }
+}

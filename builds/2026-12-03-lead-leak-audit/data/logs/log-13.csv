@@ -1,0 +1,54 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C13-030,2026-11-01T07:23,(469) 555-0144,in,voicemail,34,google_lsa,"You fixed our AC in June and it's doing the same thing again, it's not cooling at all. Need someone back out."
+C13-030b,2026-11-02T16:23,(469) 555-0144,out,answered,242,,
+C13-002,2026-11-03T09:49,(469) 555-0104,in,answered,347,unknown,
+C13-010,2026-11-03T19:49,(214) 555-0115,in,answered,435,unknown,
+C13-003,2026-11-04T06:29,(720) 555-0100,in,answered,244,direct,
+C13-043,2026-11-04T13:08,(214) 555-0192,in,voicemail,0,google_ads,
+C13-043b,2026-11-04T13:14,(214) 555-0192,out,answered,309,,
+C13-036,2026-11-06T21:34,(469) 555-0150,in,voicemail,18,google_ads,"Hi, this is Dana with a parts supplier, calling to see if you need any filters or coils restocked this month."
+C13-031,2026-11-08T07:27,(469) 555-0186,in,voicemail,37,direct,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C13-020,2026-11-08T10:57,(214) 555-0191,in,answered,586,direct,
+C13-008,2026-11-08T12:49,(512) 555-0132,in,answered,409,direct,
+C13-031b,2026-11-08T15:45,(469) 555-0186,out,answered,80,,
+C13-029,2026-11-09T11:06,(512) 555-0101,in,answered,310,unknown,
+C13-042,2026-11-09T13:41,(512) 555-0106,in,voicemail,48,google_ads,Is the technician still coming between 1 and 3 today? Nobody has shown up yet.
+C13-042b,2026-11-09T19:45,(512) 555-0106,out,answered,273,,
+C13-035,2026-11-11T14:44,(214) 555-0124,in,voicemail,20,google_ads,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C13-027,2026-11-11T18:35,(512) 555-0140,in,answered,535,yard_sign,
+C13-014,2026-11-12T11:17,(512) 555-0189,in,answered,311,organic,
+C13-028,2026-11-12T20:17,(512) 555-0165,in,answered,67,direct,
+C13-040,2026-11-14T08:36,(602) 555-0108,in,voicemail,38,unknown,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C13-039,2026-11-14T15:22,(720) 555-0178,in,voicemail,19,direct,Thermostat is blank and nothing turns on. Can you come take a look?
+C13-021,2026-11-14T16:42,(720) 555-0128,in,answered,349,direct,
+C13-040b,2026-11-14T16:44,(602) 555-0108,out,answered,298,,
+C13-037,2026-11-14T19:12,(720) 555-0117,in,voicemail,37,yard_sign,"Calling about my invoice, I think I was charged twice."
+C13-037b,2026-11-15T00:58,(720) 555-0117,out,answered,115,,
+C13-024,2026-11-15T07:43,(602) 555-0147,in,answered,407,yard_sign,
+C13-038,2026-11-16T08:33,(469) 555-0172,in,voicemail,34,google_lsa,Need a price for a new tankless water heater install. Thanks.
+C13-017,2026-11-16T08:43,(720) 555-0173,in,answered,459,direct,
+C13-001,2026-11-16T10:55,(214) 555-0156,in,answered,352,unknown,
+C13-044,2026-11-16T14:07,(602) 555-0136,in,voicemail,32,google_ads,"No heat in the rental unit I own, tenant called me. Need someone out there this week."
+C13-038b,2026-11-16T16:57,(469) 555-0172,out,missed,0,,
+C13-007,2026-11-17T14:15,(512) 555-0159,in,answered,405,yard_sign,
+C13-018,2026-11-18T07:40,(720) 555-0162,in,answered,335,yard_sign,
+C13-011,2026-11-19T07:38,(469) 555-0184,in,answered,420,organic,
+C13-023,2026-11-20T13:19,(720) 555-0195,in,answered,129,organic,
+C13-032,2026-11-21T15:52,(214) 555-0133,in,voicemail,20,google_lsa,This is a courtesy call about lowering your merchant processing fees.
+C13-004,2026-11-22T07:51,(602) 555-0176,in,answered,188,organic,
+C13-034,2026-11-22T09:42,(469) 555-0117,in,voicemail,28,organic,This is an important message about your business listing. Press one to speak to a verification specialist.
+C13-033,2026-11-22T19:59,(602) 555-0196,in,voicemail,30,yard_sign,"Calling about my invoice, I think I was charged twice."
+C13-009,2026-11-23T17:54,(602) 555-0181,in,answered,342,unknown,
+C13-033b,2026-11-24T15:59,(602) 555-0196,out,answered,342,,
+C13-025,2026-11-24T19:25,(214) 555-0187,in,answered,280,direct,
+C13-013,2026-11-25T08:09,(512) 555-0153,in,answered,596,yard_sign,
+C13-016,2026-11-25T14:42,(469) 555-0151,in,answered,154,direct,
+C13-012,2026-11-27T06:18,(214) 555-0148,in,answered,227,google_ads,
+C13-022,2026-11-28T08:49,(214) 555-0149,in,answered,157,unknown,
+C13-015,2026-11-28T11:34,(720) 555-0113,in,answered,300,unknown,
+C13-041,2026-11-28T12:21,(512) 555-0184,in,voicemail,40,google_ads,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C13-041b,2026-11-28T21:21,(512) 555-0184,out,answered,99,,
+C13-019,2026-11-28T21:22,(602) 555-0169,in,answered,141,google_lsa,
+C13-006,2026-11-29T10:44,(469) 555-0119,in,answered,268,google_lsa,
+C13-026,2026-11-30T14:34,(469) 555-0175,in,answered,216,yard_sign,
+C13-005,2026-11-30T20:25,(469) 555-0105,in,answered,125,google_ads,

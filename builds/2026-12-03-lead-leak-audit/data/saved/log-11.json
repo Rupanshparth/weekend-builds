@@ -1,0 +1,26 @@
+{
+ "C11-029": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate charge on an existing invoice."
+ },
+ "C11-027": {
+  "label": "not_a_lead",
+  "reason": "Pitches lead-generation services to the company."
+ },
+ "C11-026": {
+  "label": "job_request",
+  "reason": "Requests a price for installing a ductless mini split."
+ },
+ "C11-024": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C11-025": {
+  "label": "job_request",
+  "reason": "Requests a price for installing a ductless mini split."
+ },
+ "C11-028": {
+  "label": "job_request",
+  "reason": "Requests a price for installing a ductless mini split."
+ }
+}

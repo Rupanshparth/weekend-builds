@@ -1,0 +1,43 @@
+{
+ "hook": "Injury leads sorted before anyone opens the inbox",
+ "hook_sub": "Intake screener for agencies with personal-injury law firm clients",
+ "footage": "_video/raw.mp4",
+ "footage_start": 0.0,
+ "footage_end": 13.0,
+ "captions": [
+  [
+   2.6,
+   6.2,
+   "Every web lead becomes a fact sheet"
+  ],
+  [
+   6.2,
+   9.6,
+   "Older cases go to an attorney today"
+  ],
+  [
+   9.6,
+   13,
+   "Quotes checked against the message"
+  ]
+ ],
+ "results": [
+  [
+   "0 / 45",
+   "real injury reports read as no injury (15 x 3 runs)"
+  ],
+  [
+   "28 / 30",
+   "test leads routed right, every run"
+  ],
+  [
+   "0",
+   "incident dates made up"
+  ]
+ ],
+ "data_line": "30 real NHTSA crash reports + 30 written leads, 3 runs, GPT-6.2 Sol",
+ "breaks": "\"Treated at the hospital for 12 days\" was read as injury unknown.",
+ "breaks_sub": "So it went to a person, not an attorney. The AI writes no text, so it cannot give advice.",
+ "end": "White-label for agencies",
+ "end_sub": "2-week fixed build  \u00b7  Parth"
+}

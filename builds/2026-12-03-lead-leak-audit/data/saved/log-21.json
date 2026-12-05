@@ -1,0 +1,54 @@
+{
+ "C21-022": {
+  "label": "not_a_lead",
+  "reason": "Recruiter offering HVAC technicians to the company."
+ },
+ "C21-025": {
+  "label": "unclear",
+  "reason": "Caller stopped before explaining why they called."
+ },
+ "C21-035": {
+  "label": "status_question",
+  "reason": "Asks when a part will arrive after a technician visit."
+ },
+ "C21-027": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that stopped working."
+ },
+ "C21-033": {
+  "label": "job_request",
+  "reason": "Requests maintenance tune-ups for two systems."
+ },
+ "C21-024": {
+  "label": "job_request",
+  "reason": "Requests a service visit for a leaking restroom sink."
+ },
+ "C21-034": {
+  "label": "job_request",
+  "reason": "Needs urgent service for a leaking water heater."
+ },
+ "C21-031": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C21-030": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency pitching lead generation services."
+ },
+ "C21-036": {
+  "label": "job_request",
+  "reason": "Requests an urgent callback about a main line backup."
+ },
+ "C21-026": {
+  "label": "unclear",
+  "reason": "Caller only says hello and gives no reason."
+ },
+ "C21-032": {
+  "label": "job_request",
+  "reason": "Requests an urgent callback about a main line backup."
+ },
+ "C21-023": {
+  "label": "unclear",
+  "reason": "References a prior conversation without saying what they need."
+ }
+}

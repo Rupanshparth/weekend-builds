@@ -1,0 +1,58 @@
+{
+ "doc": "cc-18.pdf",
+ "acceptance_date": "2026-11-09",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs) November 9, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-19",
+   "deadline_time": "17:00",
+   "counting_rule": "10 calendar days after acceptance (Mon Nov 9)",
+   "explanation": "Day 10 after acceptance. Lands on a business day.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 10,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "appraisal",
+   "event": "appraisal",
+   "label": "Appraisal contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "UNIT_UNSPECIFIED",
+     "message": "The clause says \"days\" without saying calendar or business."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer's obligations are contingent on the Property appraising at not less than the Purchase Price; Buyer shall give written notice of any appraisal shortfall within twelve (12) days after the Date of Acceptance.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 12,
+   "unit": "unspecified",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 426,
+  "cost_usd": 0.021494
+ },
+ "latency_s": 9.176169999991544,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.021494
+}

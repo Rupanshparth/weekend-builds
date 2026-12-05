@@ -1,0 +1,71 @@
+{
+ "doc": "cc-10.pdf",
+ "acceptance_date": "2026-11-04",
+ "acceptance_status": "clear",
+ "acceptance_quote": "November 4, 2026",
+ "acceptance_page": 1,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-19",
+   "deadline_time": "17:00",
+   "counting_rule": "10 business days after acceptance (Wed Nov 4)",
+   "explanation": "Business day 10 after acceptance. Skipped: Sat Nov 7, Sun Nov 8, Wed Nov 11 (Veterans Day), Sat Nov 14, Sun Nov 15. A plain 10-day count would give Sat Nov 14.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) business days after the Mutual Acceptance Date (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 10,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-25",
+   "deadline_time": "17:00",
+   "counting_rule": "21 calendar days after acceptance (Wed Nov 4)",
+   "explanation": "Day 21 after acceptance. Lands on a business day.",
+   "quote": "4.2 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within twenty-one (21) calendar days after the Mutual Acceptance Date (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 21,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "title_review",
+   "event": "title_review",
+   "label": "Title objections due",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-12",
+   "deadline_time": "17:00",
+   "counting_rule": "5 business days after acceptance (Wed Nov 4)",
+   "explanation": "Business day 5 after acceptance. Skipped: Sat Nov 7, Sun Nov 8, Wed Nov 11 (Veterans Day). A plain 5-day count would give Mon Nov 9.",
+   "quote": "A-1. Added: Buyer shall deliver written title objections to Seller within five (5) business days after the Mutual Acceptance Date.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 5,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 6113,
+  "output_tokens": 442,
+  "cost_usd": 0.016646
+ },
+ "latency_s": 5.796280375041533,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.016646
+}

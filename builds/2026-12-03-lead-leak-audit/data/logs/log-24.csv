@@ -1,0 +1,39 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C24-019,2026-11-01T13:50,(469) 555-0157,in,answered,384,organic,
+C24-028,2026-11-04T06:45,(214) 555-0148,in,voicemail,45,direct,Do you guys take checks? My technician said I could pay later.
+C24-021,2026-11-04T13:16,(602) 555-0111,in,answered,202,google_lsa,
+C24-028b,2026-11-04T14:53,(214) 555-0148,out,answered,326,,
+C24-024,2026-11-04T17:34,(720) 555-0118,in,answered,331,google_ads,
+C24-008,2026-11-05T10:18,(602) 555-0153,in,answered,189,direct,
+C24-014,2026-11-05T21:48,(720) 555-0144,in,answered,95,direct,
+C24-023,2026-11-08T12:27,(214) 555-0178,in,answered,170,direct,
+C24-011,2026-11-08T18:15,(469) 555-0103,in,answered,515,yard_sign,
+C24-006,2026-11-08T19:01,(512) 555-0147,in,answered,222,direct,
+C24-007,2026-11-08T21:44,(512) 555-0107,in,answered,95,google_lsa,
+C24-027,2026-11-10T18:26,(469) 555-0169,in,voicemail,24,yard_sign,"Calling back about the estimate Mike gave us last week for the new system, we have a question about the financing paperwork you sent."
+C24-027b,2026-11-11T01:45,(469) 555-0169,out,answered,127,,
+C24-004,2026-11-11T10:34,(469) 555-0101,in,answered,96,organic,
+C24-031,2026-11-11T12:12,(602) 555-0179,in,voicemail,11,google_ads,This is a courtesy call about lowering your merchant processing fees.
+C24-025,2026-11-11T20:18,(469) 555-0112,in,answered,92,unknown,
+C24-018,2026-11-12T10:18,(469) 555-0127,in,answered,299,google_lsa,
+C24-029,2026-11-12T10:30,(512) 555-0124,in,voicemail,24,direct,"Hi, I'm calling from a lead service, we have homeowners in your area who need AC repair right now, want us to send them over?"
+C24-022,2026-11-12T19:27,(469) 555-0168,in,answered,596,unknown,
+C24-033,2026-11-17T07:45,(214) 555-0189,in,voicemail,39,google_ads,Hi yeah this is about the uh
+C24-020,2026-11-17T07:52,(720) 555-0135,in,answered,342,google_lsa,
+C24-033b,2026-11-17T12:51,(214) 555-0189,out,missed,0,,
+C24-032,2026-11-17T21:57,(720) 555-0122,in,voicemail,35,organic,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C24-032b,2026-11-18T07:06,(720) 555-0122,out,answered,216,,
+C24-005,2026-11-18T16:43,(214) 555-0132,in,answered,198,organic,
+C24-001,2026-11-19T06:46,(469) 555-0147,in,answered,260,google_lsa,
+C24-026,2026-11-19T19:03,(602) 555-0140,in,answered,429,yard_sign,
+C24-015,2026-11-19T19:40,(469) 555-0115,in,answered,187,google_ads,
+C24-002,2026-11-20T19:52,(469) 555-0150,in,answered,524,google_lsa,
+C24-009,2026-11-20T21:02,(469) 555-0176,in,answered,121,direct,
+C24-016,2026-11-22T09:52,(512) 555-0125,in,answered,296,unknown,
+C24-003,2026-11-23T10:29,(602) 555-0162,in,answered,257,google_lsa,
+C24-030,2026-11-24T15:53,(214) 555-0113,in,voicemail,26,google_ads,Is the technician still coming between 1 and 3 today? Nobody has shown up yet.
+C24-017,2026-11-24T16:17,(720) 555-0174,in,answered,600,unknown,
+C24-030b,2026-11-24T18:46,(214) 555-0113,out,answered,287,,
+C24-012,2026-11-25T08:12,(469) 555-0123,in,answered,234,google_lsa,
+C24-010,2026-11-25T15:22,(214) 555-0159,in,answered,528,google_lsa,
+C24-013,2026-11-28T14:04,(512) 555-0143,in,answered,589,yard_sign,

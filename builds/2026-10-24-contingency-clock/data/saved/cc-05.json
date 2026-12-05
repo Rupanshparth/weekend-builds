@@ -1,0 +1,71 @@
+{
+ "doc": "cc-05.pdf",
+ "acceptance_date": "2026-12-14",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs)   December 14, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-23",
+   "deadline_time": "17:00",
+   "counting_rule": "7 business days after acceptance (Mon Dec 14)",
+   "explanation": "Business day 7 after acceptance. Skipped: Sat Dec 19, Sun Dec 20. A plain 7-day count would give Mon Dec 21.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than seven (7) business days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 7,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-29",
+   "deadline_time": "17:00",
+   "counting_rule": "10 business days after acceptance (Mon Dec 14)",
+   "explanation": "Business day 10 after acceptance. Skipped: Sat Dec 19, Sun Dec 20, Fri Dec 25 (Christmas Day), Sat Dec 26, Sun Dec 27. A plain 10-day count would give Thu Dec 24.",
+   "quote": "4.2 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within ten (10) business days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 10,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "appraisal",
+   "event": "appraisal",
+   "label": "Appraisal contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2027-01-04",
+   "deadline_time": "17:00",
+   "counting_rule": "20 calendar days after acceptance (Mon Dec 14)",
+   "explanation": "Day 20 is Sun Jan 3, not a business day. Rolled forward to Mon Jan 4. Skipped: Sun Jan 3.",
+   "quote": "4.3 Buyer's obligations are contingent on the Property appraising at not less than the Purchase Price; Buyer shall give written notice of any appraisal shortfall within twenty (20) calendar days after the Date of Acceptance.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 20,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 391,
+  "cost_usd": 0.021144
+ },
+ "latency_s": 5.560956375033129,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.021144
+}

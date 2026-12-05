@@ -1,0 +1,58 @@
+{
+ "doc": "cc-27.pdf",
+ "acceptance_date": "2026-11-02",
+ "acceptance_status": "clear",
+ "acceptance_quote": "MUTUAL ACCEPTANCE DATE\nNovember 2, 2026",
+ "acceptance_page": 1,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-17",
+   "deadline_time": "17:00",
+   "counting_rule": "10 business days after acceptance (Mon Nov 2)",
+   "explanation": "Business day 10 after acceptance. Skipped: Sat Nov 7, Sun Nov 8, Wed Nov 11 (Veterans Day), Sat Nov 14, Sun Nov 15. A plain 10-day count would give Thu Nov 12.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) business days after the Mutual Acceptance Date (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 10,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "HANDWRITTEN",
+     "message": "This clause has handwriting, a strike-through or initials on it."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer shall obtain a written loan commitment on or before December 4, 2026. December 11, 2026",
+   "alt_quotes": [],
+   "page": 1,
+   "number": null,
+   "unit": "not_applicable",
+   "anchor": "written_date",
+   "verified_in_text_layer": null
+  }
+ ],
+ "usage": {
+  "input_tokens": 3609,
+  "output_tokens": 755,
+  "cost_usd": 0.014768
+ },
+ "latency_s": 11.132450125005562,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.014768
+}

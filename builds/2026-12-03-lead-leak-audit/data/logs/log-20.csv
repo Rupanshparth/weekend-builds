@@ -1,0 +1,42 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C20-033,2026-11-01T14:47,(469) 555-0123,in,voicemail,41,google_lsa,"No heat in the rental unit I own, tenant called me. Need someone out there this week."
+C20-033b,2026-11-01T17:54,(469) 555-0123,out,answered,156,,
+C20-002,2026-11-04T13:14,(214) 555-0187,in,answered,598,unknown,
+C20-032,2026-11-04T21:04,(512) 555-0185,in,voicemail,39,google_lsa,Water heater is leaking all over the garage floor. Need someone asap.
+C20-032b,2026-11-05T04:13,(512) 555-0185,out,answered,237,,
+C20-034,2026-11-05T09:32,(512) 555-0137,in,missed,0,yard_sign,
+C20-023,2026-11-06T06:15,(214) 555-0148,in,answered,293,google_ads,
+C20-019,2026-11-07T07:41,(720) 555-0100,in,answered,541,google_ads,
+C20-014,2026-11-07T11:14,(469) 555-0112,in,answered,203,unknown,
+C20-001,2026-11-08T21:11,(720) 555-0102,in,answered,121,yard_sign,
+C20-013,2026-11-10T12:41,(469) 555-0196,in,answered,540,google_ads,
+C20-035,2026-11-12T09:49,(512) 555-0164,in,voicemail,26,google_lsa,Toilet is running constantly and there's water around the base. Would like to book a visit.
+C20-027,2026-11-12T11:28,(602) 555-0111,in,voicemail,48,yard_sign,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C20-003,2026-11-13T09:17,(602) 555-0101,in,answered,89,google_ads,
+C20-011,2026-11-14T18:43,(720) 555-0151,in,answered,119,google_ads,
+C20-030,2026-11-16T10:15,(469) 555-0151,in,voicemail,39,yard_sign,"Calling for a quote on replacing our AC, the unit is about 18 years old. Please call back."
+C20-020,2026-11-16T10:58,(720) 555-0125,in,answered,206,google_ads,
+C20-030b,2026-11-16T17:46,(469) 555-0151,out,answered,66,,
+C20-005,2026-11-17T13:23,(214) 555-0110,in,answered,189,direct,
+C20-006,2026-11-17T17:44,(512) 555-0110,in,answered,168,yard_sign,
+C20-015,2026-11-19T12:05,(720) 555-0152,in,answered,516,organic,
+C20-018,2026-11-20T20:04,(512) 555-0107,in,answered,205,direct,
+C20-012,2026-11-20T20:24,(602) 555-0127,in,answered,430,unknown,
+C20-026,2026-11-20T20:42,(720) 555-0112,in,voicemail,0,organic,
+C20-029,2026-11-21T10:08,(512) 555-0148,in,voicemail,27,organic,"Hi, this is Dana with a parts supplier, calling to see if you need any filters or coils restocked this month."
+C20-029b,2026-11-21T14:16,(512) 555-0148,out,missed,0,,
+C20-025,2026-11-22T10:10,(214) 555-0192,in,voicemail,5,google_ads,Calling about the thing we talked about
+C20-025b,2026-11-22T10:27,(214) 555-0192,out,missed,0,,
+C20-021,2026-11-23T18:24,(602) 555-0131,in,answered,386,direct,
+C20-007,2026-11-24T13:03,(720) 555-0169,in,answered,267,direct,
+C20-009,2026-11-24T15:12,(469) 555-0142,in,answered,219,direct,
+C20-016,2026-11-26T15:23,(214) 555-0126,in,answered,451,unknown,
+C20-022,2026-11-27T06:37,(602) 555-0118,in,answered,597,direct,
+C20-028,2026-11-27T16:52,(214) 555-0130,in,voicemail,31,yard_sign,Main line is backing up into the basement shower. Please call as soon as you can.
+C20-010,2026-11-27T19:34,(720) 555-0163,in,answered,537,yard_sign,
+C20-031,2026-11-27T19:38,(469) 555-0129,in,voicemail,20,yard_sign,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C20-031b,2026-11-27T21:35,(469) 555-0129,out,missed,0,,
+C20-004,2026-11-28T11:03,(512) 555-0194,in,answered,224,direct,
+C20-017,2026-11-28T11:40,(469) 555-0167,in,answered,86,google_ads,
+C20-008,2026-11-28T18:09,(720) 555-0105,in,answered,571,direct,
+C20-024,2026-11-29T07:57,(214) 555-0134,in,answered,102,yard_sign,

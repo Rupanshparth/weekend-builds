@@ -1,0 +1,35 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C14-019,2026-11-01T08:40,(602) 555-0129,in,answered,364,direct,
+C14-012,2026-11-01T15:37,(602) 555-0137,in,answered,110,unknown,
+C14-009,2026-11-02T13:21,(602) 555-0111,in,answered,424,google_lsa,
+C14-002,2026-11-03T09:07,(214) 555-0141,in,answered,462,google_ads,
+C14-020,2026-11-03T18:39,(602) 555-0165,in,voicemail,45,unknown,"I'm the office manager at a dental practice, our restroom sink is leaking under the cabinet, can you send someone?"
+C14-020b,2026-11-04T04:30,(602) 555-0165,out,missed,0,,
+C14-027,2026-11-05T20:08,(512) 555-0189,in,voicemail,49,direct,Hi yeah this is about the uh
+C14-027b,2026-11-06T00:33,(512) 555-0189,out,answered,357,,
+C14-007,2026-11-06T06:10,(512) 555-0151,in,answered,181,google_lsa,
+C14-022,2026-11-06T21:32,(512) 555-0175,in,voicemail,10,direct,This is a courtesy call about lowering your merchant processing fees.
+C14-022b,2026-11-06T22:37,(512) 555-0175,out,missed,0,,
+C14-011,2026-11-09T20:35,(214) 555-0136,in,answered,306,yard_sign,
+C14-018,2026-11-10T07:45,(720) 555-0114,in,answered,362,google_ads,
+C14-014,2026-11-10T14:22,(469) 555-0166,in,answered,140,organic,
+C14-006,2026-11-10T20:33,(214) 555-0121,in,answered,287,organic,
+C14-003,2026-11-11T09:12,(469) 555-0152,in,answered,250,organic,
+C14-021,2026-11-11T19:27,(469) 555-0179,in,voicemail,47,google_ads,Final notice regarding your vehicle's extended warranty.
+C14-001,2026-11-11T20:57,(512) 555-0137,in,answered,157,yard_sign,
+C14-024,2026-11-16T09:25,(602) 555-0135,in,voicemail,6,unknown,Thermostat is blank and nothing turns on. Can you come take a look?
+C14-024b,2026-11-16T11:42,(602) 555-0135,out,answered,178,,
+C14-026,2026-11-17T09:09,(214) 555-0113,in,voicemail,21,unknown,This is an important message about your business listing. Press one to speak to a verification specialist.
+C14-017,2026-11-17T12:10,(469) 555-0174,in,answered,84,unknown,
+C14-026b,2026-11-17T15:06,(214) 555-0113,out,answered,373,,
+C14-023,2026-11-17T17:48,(214) 555-0127,in,voicemail,48,direct,Need a price for a new tankless water heater install. Thanks.
+C14-005,2026-11-18T08:16,(720) 555-0105,in,answered,62,direct,
+C14-013,2026-11-20T10:07,(214) 555-0183,in,answered,507,direct,
+C14-004,2026-11-22T10:39,(602) 555-0160,in,answered,560,google_lsa,
+C14-028,2026-11-23T21:33,(469) 555-0112,in,voicemail,34,google_lsa,[inaudible] ... call me back ... [inaudible]
+C14-016,2026-11-24T08:51,(602) 555-0187,in,answered,460,unknown,
+C14-008,2026-11-24T08:57,(469) 555-0116,in,answered,503,yard_sign,
+C14-010,2026-11-24T12:40,(469) 555-0135,in,answered,335,direct,
+C14-015,2026-11-28T06:42,(512) 555-0100,in,answered,224,direct,
+C14-025,2026-11-28T07:18,(214) 555-0132,in,voicemail,32,unknown,"Sorry, wrong number, I was trying to reach the pharmacy."
+C14-025b,2026-11-28T09:27,(214) 555-0132,out,answered,120,,

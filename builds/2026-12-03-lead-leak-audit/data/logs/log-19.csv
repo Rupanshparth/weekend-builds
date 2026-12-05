@@ -1,0 +1,56 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C19-033,2026-11-01T10:45,(720) 555-0146,in,voicemail,46,google_ads,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C19-033b,2026-11-01T12:56,(720) 555-0146,out,answered,73,,
+C19-025,2026-11-01T19:03,(512) 555-0110,in,answered,201,google_ads,
+C19-024,2026-11-02T10:46,(602) 555-0118,in,answered,174,google_lsa,
+C19-015,2026-11-02T18:39,(469) 555-0141,in,answered,347,unknown,
+C19-028,2026-11-03T06:49,(720) 555-0148,in,voicemail,16,google_ads,Do you guys take checks? My technician said I could pay later.
+C19-028b,2026-11-03T16:29,(720) 555-0148,out,answered,259,,
+C19-014,2026-11-05T09:16,(214) 555-0136,in,answered,134,direct,
+C19-043,2026-11-05T09:24,(720) 555-0106,in,missed,0,organic,
+C19-035,2026-11-07T08:00,(602) 555-0107,in,missed,0,google_lsa,
+C19-004,2026-11-07T12:17,(469) 555-0174,in,answered,61,yard_sign,
+C19-035b,2026-11-07T16:42,(602) 555-0107,out,answered,65,,
+C19-007,2026-11-08T13:28,(720) 555-0163,in,answered,281,google_lsa,
+C19-018,2026-11-08T15:38,(469) 555-0182,in,answered,563,google_ads,
+C19-001,2026-11-08T18:16,(214) 555-0144,in,answered,360,organic,
+C19-045,2026-11-09T09:32,(469) 555-0128,in,voicemail,34,google_ads,Hi yeah this is about the uh
+C19-030,2026-11-09T19:53,(720) 555-0180,in,missed,0,direct,
+C19-032,2026-11-10T19:15,(602) 555-0175,in,voicemail,33,unknown,Our AC is making a loud grinding noise and then shut off. Please call me at this number.
+C19-019,2026-11-10T20:59,(214) 555-0135,in,answered,213,google_lsa,
+C19-032b,2026-11-11T02:22,(602) 555-0175,out,answered,128,,
+C19-036,2026-11-12T09:56,(214) 555-0181,in,voicemail,39,google_ads,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C19-036b,2026-11-12T11:15,(214) 555-0181,out,answered,365,,
+C19-002,2026-11-12T15:38,(512) 555-0152,in,answered,95,google_ads,
+C19-016,2026-11-12T15:43,(720) 555-0115,in,answered,144,google_ads,
+C19-027,2026-11-13T08:57,(469) 555-0148,in,answered,260,google_ads,
+C19-026,2026-11-13T17:11,(720) 555-0182,in,answered,95,direct,
+C19-029,2026-11-13T19:03,(469) 555-0169,in,voicemail,40,organic,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C19-042,2026-11-16T20:24,(720) 555-0179,in,voicemail,0,yard_sign,
+C19-009,2026-11-17T11:14,(469) 555-0144,in,answered,89,organic,
+C19-010,2026-11-18T11:29,(469) 555-0150,in,answered,346,unknown,
+C19-012,2026-11-19T16:44,(602) 555-0186,in,answered,345,direct,
+C19-034,2026-11-20T06:34,(214) 555-0148,in,voicemail,49,yard_sign,Looking for someone to do a maintenance tune-up on two systems before winter. Call me back please.
+C19-038,2026-11-20T14:36,(214) 555-0188,in,voicemail,10,unknown,Toilet is running constantly and there's water around the base. Would like to book a visit.
+C19-034b,2026-11-20T15:46,(214) 555-0148,out,answered,335,,
+C19-038b,2026-11-20T16:18,(214) 555-0188,out,missed,0,,
+C19-021,2026-11-20T19:12,(602) 555-0168,in,answered,417,unknown,
+C19-020,2026-11-21T08:55,(214) 555-0142,in,answered,137,yard_sign,
+C19-022,2026-11-21T16:10,(512) 555-0164,in,answered,97,unknown,
+C19-013,2026-11-21T18:55,(512) 555-0193,in,answered,364,google_ads,
+C19-005,2026-11-21T21:02,(720) 555-0120,in,answered,158,direct,
+C19-008,2026-11-22T15:58,(720) 555-0188,in,answered,352,google_lsa,
+C19-006,2026-11-23T08:26,(469) 555-0138,in,answered,296,yard_sign,
+C19-003,2026-11-23T10:46,(214) 555-0150,in,answered,114,organic,
+C19-023,2026-11-23T17:56,(214) 555-0131,in,answered,587,yard_sign,
+C19-031,2026-11-27T16:13,(214) 555-0193,in,voicemail,46,yard_sign,Hi yeah this is about the uh
+C19-040,2026-11-27T21:29,(469) 555-0133,in,voicemail,28,google_ads,Water heater is leaking all over the garage floor. Need someone asap.
+C19-011,2026-11-29T09:16,(602) 555-0131,in,answered,600,google_ads,
+C19-044,2026-11-29T11:45,(214) 555-0189,in,voicemail,26,google_ads,Kitchen sink is backed up and the disposal won't turn. Can you send a plumber tomorrow morning?
+C19-031b,2026-11-29T13:13,(214) 555-0193,out,answered,284,,
+C19-017,2026-11-29T18:10,(602) 555-0174,in,answered,335,direct,
+C19-037,2026-11-29T20:37,(512) 555-0162,in,voicemail,34,direct,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C19-037b,2026-11-29T21:01,(512) 555-0162,out,answered,94,,
+C19-041,2026-11-30T06:04,(469) 555-0156,in,voicemail,33,direct,Water heater is leaking all over the garage floor. Need someone asap.
+C19-039,2026-11-30T12:12,(512) 555-0187,in,voicemail,16,organic,Just wanted to confirm my appointment for Friday.
+C19-039b,2026-11-30T13:03,(512) 555-0187,out,missed,0,,

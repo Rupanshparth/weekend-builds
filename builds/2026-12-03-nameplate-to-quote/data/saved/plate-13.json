@@ -1,0 +1,18 @@
+{
+ "brand": {
+  "value": "BELLHAVEN AIR",
+  "readable": "clear"
+ },
+ "model_number": {
+  "value": null,
+  "readable": "partly"
+ },
+ "serial_number": {
+  "value": "B2011226984",
+  "readable": "clear"
+ },
+ "refrigerant": {
+  "value": "R-410A",
+  "readable": "clear"
+ }
+}

@@ -1,0 +1,8 @@
+flowchart LR
+  A[Web form / chat message<br/>+ submitted time] --> B[gpt-6.2-sol extracts facts only<br/>fields + verbatim quotes, no free text]
+  B --> C[Code: quote guard<br/>drops any quote not in the message]
+  B --> D[Code: firm routing rules, first match wins<br/>minor > has lawyer > type not taken > not injured > unknowns > age]
+  D --> E1[Attorney review today]
+  D --> E2[Attorney review]
+  D --> E3[Needs a person]
+  D --> E4[Suggest refer out, staff decides]

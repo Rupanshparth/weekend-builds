@@ -1,0 +1,60 @@
+{
+ "doc": "cc-24.pdf",
+ "acceptance_date": "2026-11-02",
+ "acceptance_status": "clear",
+ "acceptance_quote": "November 2, 2026",
+ "acceptance_page": 1,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-12",
+   "deadline_time": "17:00",
+   "counting_rule": "10 calendar days after acceptance (Mon Nov 2)",
+   "explanation": "Day 10 after acceptance. Lands on a business day.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) calendar days after the Mutual Acceptance Date (the \u201cInspection Period\u201d).",
+   "alt_quotes": [],
+   "page": 1,
+   "number": 10,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": null
+  },
+  {
+   "id": "closing",
+   "event": "closing",
+   "label": "Closing",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "CONFLICT",
+     "message": "The main agreement and the addendum disagree on this deadline."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Closing shall take place on or before December 18, 2026.",
+   "alt_quotes": [
+    "A-1. Restated: Closing shall take place on or before December 28, 2026."
+   ],
+   "page": 1,
+   "number": null,
+   "unit": "not_applicable",
+   "anchor": "written_date",
+   "verified_in_text_layer": null
+  }
+ ],
+ "usage": {
+  "input_tokens": 6113,
+  "output_tokens": 646,
+  "cost_usd": 0.018686
+ },
+ "latency_s": 10.946445790992584,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.018686
+}

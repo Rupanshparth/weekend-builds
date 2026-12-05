@@ -1,0 +1,71 @@
+{
+ "doc": "cc-04.pdf",
+ "acceptance_date": "2026-11-12",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs) November 12, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-27",
+   "deadline_time": "17:00",
+   "counting_rule": "14 calendar days after acceptance (Thu Nov 12)",
+   "explanation": "Day 14 is Thu Nov 26 (Thanksgiving Day), not a business day. Rolled forward to Fri Nov 27. Skipped: Thu Nov 26 (Thanksgiving Day).",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than fourteen (14) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 14,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "financing",
+   "event": "financing",
+   "label": "Financing contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-12-14",
+   "deadline_time": "17:00",
+   "counting_rule": "30 calendar days after acceptance (Thu Nov 12)",
+   "explanation": "Day 30 is Sat Dec 12, not a business day. Rolled forward to Mon Dec 14. Skipped: Sat Dec 12, Sun Dec 13.",
+   "quote": "4.2 Buyer's obligations are contingent on Buyer obtaining a written loan commitment within thirty (30) calendar days after the Date of Acceptance (the \"Financing Contingency\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 30,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "title_review",
+   "event": "title_review",
+   "label": "Title objections due",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-19",
+   "deadline_time": "17:00",
+   "counting_rule": "5 business days after acceptance (Thu Nov 12)",
+   "explanation": "Business day 5 after acceptance. Skipped: Sat Nov 14, Sun Nov 15. A plain 5-day count would give Tue Nov 17.",
+   "quote": "4.3 Buyer shall deliver written title objections to Seller within five (5) business days after the Date of Acceptance.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 5,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 366,
+  "cost_usd": 0.020894
+ },
+ "latency_s": 5.853785165993031,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.020894
+}

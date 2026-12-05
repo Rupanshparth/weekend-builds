@@ -1,0 +1,58 @@
+{
+ "doc": "cc-28.pdf",
+ "acceptance_date": "2026-11-02",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs) November 2, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-12",
+   "deadline_time": "17:00",
+   "counting_rule": "10 calendar days after acceptance (Mon Nov 2)",
+   "explanation": "Day 10 after acceptance. Lands on a business day.",
+   "quote": "4.1 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than ten (10) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 10,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "disclosure_review",
+   "event": "disclosure_review",
+   "label": "Seller disclosure review",
+   "status": "needs_review",
+   "flags": [
+    {
+     "code": "UNSUPPORTED_ANCHOR",
+     "message": "The clock starts from something other than acceptance or a written date."
+    }
+   ],
+   "deadline_date": null,
+   "deadline_time": null,
+   "counting_rule": "",
+   "explanation": "",
+   "quote": "4.2 Buyer may terminate this Agreement by written notice given within five (5) calendar days after Buyer receives the Seller's Disclosure Statement.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 5,
+   "unit": "calendar",
+   "anchor": "other_event",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 326,
+  "cost_usd": 0.020494
+ },
+ "latency_s": 4.799083041027188,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.020494
+}

@@ -1,0 +1,58 @@
+{
+ "C25-041": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ },
+ "C25-032": {
+  "label": "not_a_lead",
+  "reason": "Pitches lead generation services to the company."
+ },
+ "C25-031": {
+  "label": "not_a_lead",
+  "reason": "Calls about a service technician job opening."
+ },
+ "C25-036": {
+  "label": "unclear",
+  "reason": "Inaudible message gives no reason for the callback."
+ },
+ "C25-034": {
+  "label": "job_request",
+  "reason": "Requests a price for installing a ductless mini split."
+ },
+ "C25-043": {
+  "label": "unclear",
+  "reason": "Greeting only; no request is stated."
+ },
+ "C25-039": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification pitch."
+ },
+ "C25-040": {
+  "label": "job_request",
+  "reason": "Requests heating repair for a rental unit this week."
+ },
+ "C25-042": {
+  "label": "job_request",
+  "reason": "Requests a quote for installing a tankless water heater."
+ },
+ "C25-035": {
+  "label": "job_request",
+  "reason": "Requests a quote to replace an aging AC unit."
+ },
+ "C25-030": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a clogged sink and malfunctioning disposal."
+ },
+ "C25-038": {
+  "label": "job_request",
+  "reason": "Requests same-day service for a furnace blowing cold air."
+ },
+ "C25-046": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ },
+ "C25-037": {
+  "label": "not_a_lead",
+  "reason": "Parts supplier offers to restock filters or coils."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc": "cc-29.pdf",
+ "acceptance_date": "2026-11-10",
+ "acceptance_status": "clear",
+ "acceptance_quote": "Date of Acceptance (the date the last party signs)    November 10, 2026",
+ "acceptance_page": 3,
+ "rows": [
+  {
+   "id": "earnest_money",
+   "event": "earnest_money",
+   "label": "Earnest money deposit due",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-12",
+   "deadline_time": "17:00",
+   "counting_rule": "1 business days after acceptance (Tue Nov 10)",
+   "explanation": "Business day 1 after acceptance. Skipped: Wed Nov 11 (Veterans Day). A plain 1-day count would give Wed Nov 11.",
+   "quote": "4.1 Within one (1) business day after the Date of Acceptance, Buyer shall deliver the Earnest Money deposit to the Escrow Agent.",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 1,
+   "unit": "business",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  },
+  {
+   "id": "inspection",
+   "event": "inspection",
+   "label": "Inspection contingency",
+   "status": "ready",
+   "flags": [],
+   "deadline_date": "2026-11-17",
+   "deadline_time": "17:00",
+   "counting_rule": "7 calendar days after acceptance (Tue Nov 10)",
+   "explanation": "Day 7 after acceptance. Lands on a business day.",
+   "quote": "4.2 Buyer may inspect the Property and shall deliver any written repair request or notice of termination to Seller not later than seven (7) calendar days after the Date of Acceptance (the \"Inspection Period\").",
+   "alt_quotes": [],
+   "page": 2,
+   "number": 7,
+   "unit": "calendar",
+   "anchor": "acceptance",
+   "verified_in_text_layer": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 8617,
+  "output_tokens": 318,
+  "cost_usd": 0.020413999999999998
+ },
+ "latency_s": 4.872402957989834,
+ "disclaimer": "Synthetic sample data. These dates must be confirmed by the listing agent or transaction coordinator against the signed contract. Not legal advice.",
+ "cost_usd": 0.020413999999999998
+}

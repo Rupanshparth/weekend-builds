@@ -1,0 +1,15 @@
+{
+ "case_type": "dog_bite",
+ "date_kind": "exact",
+ "incident_date": "2026-11-16",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "Got bit by a coworker's dog",
+  "Nov 16 2026",
+  "4 stitches."
+ ]
+}

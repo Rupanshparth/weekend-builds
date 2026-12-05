@@ -1,0 +1,38 @@
+{
+ "C04-032": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a home-service request."
+ },
+ "C04-023": {
+  "label": "job_request",
+  "reason": "Requests same-day service for a furnace blowing cold air."
+ },
+ "C04-031": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat."
+ },
+ "C04-030": {
+  "label": "unclear",
+  "reason": "Callback requested, but the reason is inaudible."
+ },
+ "C04-024": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat."
+ },
+ "C04-027": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ },
+ "C04-022": {
+  "label": "unclear",
+  "reason": "Asks about financing; no work requested or booking confirmed."
+ },
+ "C04-025": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C04-029": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate charge on an existing invoice."
+ }
+}

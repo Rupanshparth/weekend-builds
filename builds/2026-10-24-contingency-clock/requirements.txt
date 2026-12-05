@@ -1,0 +1,6 @@
+openai==3.37.0
+streamlit==1.65.0
+pydantic==2.14.1
+python-dotenv==1.2.4
+pymupdf==1.28.2
+pytest==9.1.1

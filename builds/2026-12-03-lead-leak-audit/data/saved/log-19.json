@@ -1,0 +1,58 @@
+{
+ "C19-033": {
+  "label": "job_request",
+  "reason": "Asks for a price to install a ductless mini split."
+ },
+ "C19-028": {
+  "label": "status_question",
+  "reason": "Asks whether checks are accepted for an existing job."
+ },
+ "C19-045": {
+  "label": "unclear",
+  "reason": "Message cuts off before stating the purpose."
+ },
+ "C19-032": {
+  "label": "job_request",
+  "reason": "Requests a callback about an AC that ground loudly and stopped."
+ },
+ "C19-036": {
+  "label": "job_request",
+  "reason": "Asks for a price to install a ductless mini split."
+ },
+ "C19-029": {
+  "label": "not_a_lead",
+  "reason": "Pitches marketing services to generate contractor leads."
+ },
+ "C19-034": {
+  "label": "job_request",
+  "reason": "Requests maintenance tune-ups for two systems."
+ },
+ "C19-038": {
+  "label": "job_request",
+  "reason": "Wants to book a visit for a running, leaking toilet."
+ },
+ "C19-031": {
+  "label": "unclear",
+  "reason": "Message cuts off before stating the purpose."
+ },
+ "C19-040": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C19-044": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a backed-up sink and jammed disposal."
+ },
+ "C19-037": {
+  "label": "job_request",
+  "reason": "Asks for a price to install a ductless mini split."
+ },
+ "C19-041": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C19-039": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ }
+}

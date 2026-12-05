@@ -1,0 +1,54 @@
+{
+ "C05-030": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a request for service."
+ },
+ "C05-028": {
+  "label": "not_a_lead",
+  "reason": "Marketing agency is pitching lead generation services."
+ },
+ "C05-034": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a request for service."
+ },
+ "C05-038": {
+  "label": "not_a_lead",
+  "reason": "Automated business listing verification solicitation."
+ },
+ "C05-029": {
+  "label": "not_a_lead",
+  "reason": "Vehicle warranty solicitation, not a request for service."
+ },
+ "C05-031": {
+  "label": "job_request",
+  "reason": "Requests a plumber for a backed-up sink and jammed disposal."
+ },
+ "C05-033": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ },
+ "C05-032": {
+  "label": "unclear",
+  "reason": "Only a greeting; no purpose is stated."
+ },
+ "C05-039": {
+  "label": "job_request",
+  "reason": "Requests a visit to diagnose a blank thermostat."
+ },
+ "C05-036": {
+  "label": "job_request",
+  "reason": "Requests maintenance tune-ups for two systems."
+ },
+ "C05-037": {
+  "label": "job_request",
+  "reason": "Asks for a price to install a ductless mini-split."
+ },
+ "C05-027": {
+  "label": "not_a_lead",
+  "reason": "County permit office returning a call about inspection scheduling."
+ },
+ "C05-035": {
+  "label": "status_question",
+  "reason": "Asks when a part from an existing service job will arrive."
+ }
+}

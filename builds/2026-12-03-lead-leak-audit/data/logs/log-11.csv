@@ -1,0 +1,35 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C11-017,2026-11-01T18:56,(602) 555-0137,in,answered,412,yard_sign,
+C11-016,2026-11-02T19:20,(720) 555-0190,in,answered,494,google_lsa,
+C11-029,2026-11-03T18:25,(469) 555-0124,in,voicemail,36,google_ads,"Calling about my invoice, I think I was charged twice."
+C11-029b,2026-11-03T20:16,(469) 555-0124,out,answered,126,,
+C11-015,2026-11-04T09:01,(214) 555-0143,in,answered,198,yard_sign,
+C11-027,2026-11-06T07:33,(602) 555-0117,in,voicemail,23,unknown,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C11-027b,2026-11-06T11:04,(602) 555-0117,out,answered,289,,
+C11-026,2026-11-06T14:25,(469) 555-0106,in,voicemail,37,direct,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C11-026b,2026-11-06T20:07,(469) 555-0106,out,answered,290,,
+C11-006,2026-11-08T08:28,(602) 555-0186,in,answered,437,google_lsa,
+C11-001,2026-11-13T10:11,(602) 555-0199,in,answered,144,google_ads,
+C11-008,2026-11-13T17:08,(602) 555-0167,in,answered,250,google_ads,
+C11-013,2026-11-13T19:38,(214) 555-0167,in,answered,211,google_lsa,
+C11-019,2026-11-14T16:01,(469) 555-0107,in,answered,201,organic,
+C11-012,2026-11-15T07:07,(512) 555-0139,in,answered,535,google_lsa,
+C11-007,2026-11-15T13:49,(214) 555-0135,in,answered,471,organic,
+C11-020,2026-11-17T17:25,(469) 555-0175,in,answered,179,google_lsa,
+C11-024,2026-11-18T20:34,(720) 555-0105,in,voicemail,48,yard_sign,Toilet is running constantly and there's water around the base. Would like to book a visit.
+C11-023,2026-11-19T15:33,(720) 555-0159,in,answered,380,unknown,
+C11-022,2026-11-20T14:57,(512) 555-0150,in,answered,157,unknown,
+C11-003,2026-11-22T08:27,(720) 555-0124,in,answered,62,google_ads,
+C11-025,2026-11-22T18:53,(602) 555-0174,in,voicemail,50,direct,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C11-025b,2026-11-23T04:19,(602) 555-0174,out,missed,0,,
+C11-021,2026-11-23T06:39,(602) 555-0123,in,answered,261,unknown,
+C11-009,2026-11-23T07:19,(469) 555-0196,in,answered,591,google_ads,
+C11-005,2026-11-23T12:35,(214) 555-0157,in,answered,246,unknown,
+C11-004,2026-11-23T17:29,(469) 555-0199,in,answered,584,yard_sign,
+C11-011,2026-11-24T10:17,(512) 555-0123,in,answered,76,direct,
+C11-018,2026-11-24T12:51,(602) 555-0107,in,answered,347,google_lsa,
+C11-002,2026-11-26T06:34,(602) 555-0127,in,answered,392,organic,
+C11-028,2026-11-26T18:37,(602) 555-0171,in,voicemail,35,google_lsa,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C11-028b,2026-11-26T23:40,(602) 555-0171,out,missed,0,,
+C11-010,2026-11-27T11:52,(214) 555-0190,in,answered,473,direct,
+C11-014,2026-11-30T08:00,(469) 555-0151,in,answered,304,google_ads,

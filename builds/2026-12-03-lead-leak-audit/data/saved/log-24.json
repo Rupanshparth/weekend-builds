@@ -1,0 +1,30 @@
+{
+ "C24-028": {
+  "label": "status_question",
+  "reason": "Asks about paying by check after a technician visit."
+ },
+ "C24-027": {
+  "label": "status_question",
+  "reason": "Asks about financing paperwork already sent for an existing estimate."
+ },
+ "C24-031": {
+  "label": "not_a_lead",
+  "reason": "Pitches lower merchant processing fees."
+ },
+ "C24-029": {
+  "label": "not_a_lead",
+  "reason": "Offers sales leads rather than requesting HVAC work."
+ },
+ "C24-033": {
+  "label": "unclear",
+  "reason": "Message cuts off before the caller states a purpose."
+ },
+ "C24-032": {
+  "label": "not_a_lead",
+  "reason": "Pitches marketing services to the company."
+ },
+ "C24-030": {
+  "label": "status_question",
+  "reason": "Checks the technician\u2019s arrival window for a scheduled appointment."
+ }
+}

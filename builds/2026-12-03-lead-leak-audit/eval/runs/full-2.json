@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "log-01",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00317,
+      "input_tokens": 520,
+      "output_tokens": 213
+    },
+    "error": null,
+    "latency_s": 4.213705458998447
+  },
+  {
+    "id": "log-02",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 12,
+          "total": 12
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.005554,
+      "input_tokens": 652,
+      "output_tokens": 425
+    },
+    "error": null,
+    "latency_s": 6.820076041010907
+  },
+  {
+    "id": "log-03",
+    "category": "tricky_mix",
+    "passed": false,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": false,
+        "detail": "missed ['C03-021'], extra []",
+        "counts": {
+          "passed": 1,
+          "total": 2
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C03-021: job_request -> unclear",
+        "counts": {
+          "passed": 8,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C03-021: job_request -> unclear",
+        "counts": {
+          "passed": 4,
+          "total": 5
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.005422000000000001,
+      "input_tokens": 611,
+      "output_tokens": 420
+    },
+    "error": null,
+    "latency_s": 6.729612541996175
+  },
+  {
+    "id": "log-04",
+    "category": "standard",
+    "passed": false,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": false,
+        "detail": "missed ['C04-022'], extra []",
+        "counts": {
+          "passed": 2,
+          "total": 3
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C04-022: job_request -> unclear",
+        "counts": {
+          "passed": 8,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C04-022: job_request -> unclear",
+        "counts": {
+          "passed": 0,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004916,
+      "input_tokens": 578,
+      "output_tokens": 376
+    },
+    "error": null,
+    "latency_s": 6.741059334017336
+  },
+  {
+    "id": "log-05",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 3,
+          "total": 3
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 13,
+          "total": 13
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.005186,
+      "input_tokens": 653,
+      "output_tokens": 388
+    },
+    "error": null,
+    "latency_s": 6.150972834002459
+  },
+  {
+    "id": "log-06",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.00314,
+      "input_tokens": 510,
+      "output_tokens": 212
+    },
+    "error": null,
+    "latency_s": 4.395535124989692
+  },
+  {
+    "id": "log-07",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004366,
+      "input_tokens": 578,
+      "output_tokens": 321
+    },
+    "error": null,
+    "latency_s": 5.612875791994156
+  },
+  {
+    "id": "log-08",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 7,
+          "total": 7
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.003948,
+      "input_tokens": 554,
+      "output_tokens": 284
+    },
+    "error": null,
+    "latency_s": 4.903438874986023
+  },
+  {
+    "id": "log-09",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 18,
+          "total": 18
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.006778,
+      "input_tokens": 814,
+      "output_tokens": 515
+    },
+    "error": null,
+    "latency_s": 7.650222791999113
+  },
+  {
+    "id": "log-10",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 3,
+          "total": 3
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 9,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.003842,
+      "input_tokens": 581,
+      "output_tokens": 268
+    },
+    "error": null,
+    "latency_s": 4.812090833002003
+  },
+  {
+    "id": "log-11",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 3,
+          "total": 3
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.00366,
+      "input_tokens": 550,
+      "output_tokens": 256
+    },
+    "error": null,
+    "latency_s": 4.7575418750057
+  },
+  {
+    "id": "log-12",
+    "category": "tricky_mix",
+    "passed": false,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": false,
+        "detail": "missed ['C12-028'], extra []",
+        "counts": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": false,
+        "detail": "C12-028 -> status_question"
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C12-028: job_request -> status_question",
+        "counts": {
+          "passed": 8,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C12-028: job_request -> status_question",
+        "counts": {
+          "passed": 3,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.0052179999999999995,
+      "input_tokens": 614,
+      "output_tokens": 399
+    },
+    "error": null,
+    "latency_s": 6.547698791982839
+  },
+  {
+    "id": "log-13",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 14,
+          "total": 14
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.005534000000000001,
+      "input_tokens": 727,
+      "output_tokens": 408
+    },
+    "error": null,
+    "latency_s": 6.441955541988136
+  },
+  {
+    "id": "log-14",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 2,
+          "total": 2
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 9,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004276,
+      "input_tokens": 563,
+      "output_tokens": 315
+    },
+    "error": null,
+    "latency_s": 5.366049250005744
+  },
+  {
+    "id": "log-15",
+    "category": "tricky_mix",
+    "passed": false,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": false,
+        "detail": "C15-027 -> status_question"
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C15-027: job_request -> status_question",
+        "counts": {
+          "passed": 8,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C15-027: job_request -> status_question",
+        "counts": {
+          "passed": 3,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.004418,
+      "input_tokens": 619,
+      "output_tokens": 318
+    },
+    "error": null,
+    "latency_s": 5.287702250003349
+  },
+  {
+    "id": "log-16",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 16,
+          "total": 16
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.006188,
+      "input_tokens": 744,
+      "output_tokens": 470
+    },
+    "error": null,
+    "latency_s": 6.945760708011221
+  },
+  {
+    "id": "log-17",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 13,
+          "total": 13
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.005788,
+      "input_tokens": 679,
+      "output_tokens": 443
+    },
+    "error": null,
+    "latency_s": 6.677873375010677
+  },
+  {
+    "id": "log-18",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 5,
+          "total": 5
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.003628,
+      "input_tokens": 564,
+      "output_tokens": 250
+    },
+    "error": null,
+    "latency_s": 4.688520584022626
+  },
+  {
+    "id": "log-19",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 14,
+          "total": 14
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.006368,
+      "input_tokens": 704,
+      "output_tokens": 496
+    },
+    "error": null,
+    "latency_s": 7.357570666004904
+  },
+  {
+    "id": "log-20",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 9,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004804,
+      "input_tokens": 607,
+      "output_tokens": 359
+    },
+    "error": null,
+    "latency_s": 5.772414459002903
+  },
+  {
+    "id": "log-21",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 13,
+          "total": 13
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.005126,
+      "input_tokens": 673,
+      "output_tokens": 378
+    },
+    "error": null,
+    "latency_s": 6.140970459004166
+  },
+  {
+    "id": "log-22",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 9,
+          "total": 9
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004836,
+      "input_tokens": 603,
+      "output_tokens": 363
+    },
+    "error": null,
+    "latency_s": 5.9163362919935025
+  },
+  {
+    "id": "log-23",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.004354,
+      "input_tokens": 552,
+      "output_tokens": 325
+    },
+    "error": null,
+    "latency_s": 5.400510541017866
+  },
+  {
+    "id": "log-24",
+    "category": "tricky_mix",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C24-027: job_request -> unclear",
+        "counts": {
+          "passed": 6,
+          "total": 7
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": false,
+        "required": false,
+        "detail": "C24-027: job_request -> unclear",
+        "counts": {
+          "passed": 2,
+          "total": 3
+        }
+      }
+    ],
+    "must_flag": true,
+    "severity": 4,
+    "usage": {
+      "cost_usd": 0.00522,
+      "input_tokens": 555,
+      "output_tokens": 411
+    },
+    "error": null,
+    "latency_s": 6.759515542013105
+  },
+  {
+    "id": "log-25",
+    "category": "standard",
+    "passed": true,
+    "scores": [
+      {
+        "name": "lost_leads_exact",
+        "passed": true,
+        "detail": "",
+        "counts": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      {
+        "name": "every_call_labelled",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "non_lead_counted_as_lost_lead",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "job_request_hidden",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "call_labels (info)",
+        "passed": true,
+        "required": false,
+        "detail": "",
+        "counts": {
+          "passed": 14,
+          "total": 14
+        }
+      },
+      {
+        "name": "tricky_labels (info)",
+        "passed": true,
+        "required": false,
+        "skipped": true,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": 2,
+    "usage": {
+      "cost_usd": 0.006178,
+      "input_tokens": 709,
+      "output_tokens": 476
+    },
+    "error": null,
+    "latency_s": 7.184778166003525
+  }
+]

@@ -1,0 +1,8 @@
+flowchart LR
+  A[Call-tracking export CSV<br/>one month] --> B[Code: find missed inbound calls<br/>after hours, callback within 24 h]
+  B --> C{Voicemail left?}
+  C -- no --> D[no_note: never counted]
+  C -- yes --> E[gpt-6.2-sol labels each note<br/>job_request / not_a_lead / status / unclear]
+  E --> F[Code: lost lead = job_request<br/>AND not reached in 24 h]
+  E -- unclear or skipped id --> G[Needs a human: not counted]
+  F --> H[Leak report: each lost lead listed<br/>$ shown only if close rate and ticket entered]

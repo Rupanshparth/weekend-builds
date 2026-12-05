@@ -1,0 +1,59 @@
+call_id,start_time,caller,direction,status,duration_s,source,note
+C16-005,2026-11-05T06:05,(214) 555-0115,in,answered,559,unknown,
+C16-022,2026-11-05T06:44,(512) 555-0141,in,answered,211,direct,
+C16-037,2026-11-05T09:23,(469) 555-0122,in,missed,0,google_ads,
+C16-034,2026-11-05T18:16,(720) 555-0110,in,voicemail,5,yard_sign,This is an important message about your business listing. Press one to speak to a verification specialist.
+C16-034b,2026-11-06T00:10,(720) 555-0110,out,missed,0,,
+C16-004,2026-11-07T16:55,(214) 555-0120,in,answered,525,unknown,
+C16-039,2026-11-07T17:01,(720) 555-0179,in,voicemail,46,google_ads,Main line is backing up into the basement shower. Please call as soon as you can.
+C16-038,2026-11-07T20:34,(720) 555-0190,in,voicemail,12,yard_sign,"Hi, the tech was here Tuesday, just calling to ask when the part will be in."
+C16-037b,2026-11-07T22:23,(469) 555-0122,out,answered,287,,
+C16-038b,2026-11-07T23:03,(720) 555-0190,out,answered,295,,
+C16-008,2026-11-08T06:56,(512) 555-0109,in,answered,132,yard_sign,
+C16-003,2026-11-09T12:30,(469) 555-0185,in,answered,127,google_lsa,
+C16-010,2026-11-12T08:41,(214) 555-0138,in,answered,491,google_ads,
+C16-023,2026-11-12T10:53,(214) 555-0114,in,answered,109,organic,
+C16-046,2026-11-13T15:40,(469) 555-0175,in,voicemail,22,google_lsa,"Sorry, wrong number, I was trying to reach the pharmacy."
+C16-047,2026-11-13T15:41,(512) 555-0196,in,voicemail,26,google_lsa,Main line is backing up into the basement shower. Please call as soon as you can.
+C16-033,2026-11-13T18:15,(469) 555-0154,in,voicemail,36,unknown,This is a courtesy call about lowering your merchant processing fees.
+C16-002,2026-11-13T19:09,(469) 555-0184,in,answered,582,organic,
+C16-047b,2026-11-13T22:44,(512) 555-0196,out,answered,344,,
+C16-026,2026-11-14T21:10,(469) 555-0106,in,answered,211,google_lsa,
+C16-024,2026-11-15T08:59,(602) 555-0130,in,answered,140,direct,
+C16-028,2026-11-15T16:13,(469) 555-0142,in,answered,486,google_lsa,
+C16-036,2026-11-16T10:07,(512) 555-0164,in,voicemail,11,google_lsa,Need a price for a new tankless water heater install. Thanks.
+C16-013,2026-11-16T12:18,(512) 555-0124,in,answered,508,direct,
+C16-012,2026-11-17T07:43,(602) 555-0175,in,answered,525,organic,
+C16-018,2026-11-17T16:41,(602) 555-0139,in,answered,194,unknown,
+C16-025,2026-11-18T15:10,(469) 555-0141,in,answered,316,organic,
+C16-035,2026-11-19T07:02,(469) 555-0169,in,voicemail,15,google_ads,"Hi, our furnace is blowing cold air and it's 40 degrees in the house. Can someone come out today? Call me back."
+C16-001,2026-11-20T08:20,(602) 555-0146,in,answered,443,google_lsa,
+C16-042,2026-11-20T09:24,(602) 555-0126,in,voicemail,44,yard_sign,This is an important message about your business listing. Press one to speak to a verification specialist.
+C16-043,2026-11-21T12:34,(602) 555-0121,in,voicemail,11,organic,Kitchen sink is backed up and the disposal won't turn. Can you send a plumber tomorrow morning?
+C16-043b,2026-11-21T13:47,(602) 555-0121,out,answered,147,,
+C16-016,2026-11-21T16:00,(512) 555-0153,in,answered,255,google_ads,
+C16-032,2026-11-22T07:11,(214) 555-0189,in,voicemail,48,google_ads,"Hi, I run a marketing agency and we help contractors get more leads, wanted to set up a quick call."
+C16-027,2026-11-22T08:38,(602) 555-0161,in,answered,171,google_ads,
+C16-032b,2026-11-22T13:37,(214) 555-0189,out,answered,271,,
+C16-044,2026-11-23T08:39,(214) 555-0179,in,voicemail,26,google_lsa,"Sorry, wrong number, I was trying to reach the pharmacy."
+C16-045,2026-11-23T10:00,(469) 555-0133,in,voicemail,19,organic,"Hey, I saw your ad, looking to get a ductless mini split put in the upstairs bedroom. What would that run?"
+C16-045b,2026-11-23T10:56,(469) 555-0133,out,missed,0,,
+C16-009,2026-11-24T10:41,(512) 555-0137,in,answered,132,google_lsa,
+C16-040,2026-11-24T15:31,(602) 555-0184,in,voicemail,10,direct,This is an important message about your business listing. Press one to speak to a verification specialist.
+C16-020,2026-11-24T17:26,(469) 555-0160,in,answered,273,unknown,
+C16-007,2026-11-24T19:32,(214) 555-0171,in,answered,369,yard_sign,
+C16-040b,2026-11-24T21:04,(602) 555-0184,out,missed,0,,
+C16-019,2026-11-25T09:09,(602) 555-0129,in,answered,345,google_ads,
+C16-044b,2026-11-25T11:39,(214) 555-0179,out,answered,92,,
+C16-014,2026-11-26T11:27,(720) 555-0100,in,answered,171,direct,
+C16-011,2026-11-26T12:22,(214) 555-0175,in,answered,512,organic,
+C16-006,2026-11-26T13:38,(720) 555-0159,in,answered,240,direct,
+C16-029,2026-11-26T14:16,(720) 555-0102,in,answered,244,organic,
+C16-041,2026-11-27T18:51,(469) 555-0117,in,voicemail,42,google_ads,This is a courtesy call about lowering your merchant processing fees.
+C16-041b,2026-11-27T22:21,(469) 555-0117,out,answered,249,,
+C16-030,2026-11-28T09:32,(469) 555-0132,in,voicemail,8,direct,Hello? Hello?
+C16-030b,2026-11-28T12:40,(469) 555-0132,out,missed,0,,
+C16-015,2026-11-30T10:49,(602) 555-0179,in,answered,566,unknown,
+C16-031,2026-11-30T13:19,(214) 555-0197,in,missed,0,yard_sign,
+C16-017,2026-11-30T16:12,(214) 555-0168,in,answered,300,yard_sign,
+C16-021,2026-11-30T21:38,(512) 555-0199,in,answered,568,unknown,

@@ -1,0 +1,34 @@
+{
+ "C23-026": {
+  "label": "not_a_lead",
+  "reason": "Recruiting firm offering HVAC technicians."
+ },
+ "C23-032": {
+  "label": "status_question",
+  "reason": "Questions a possible duplicate charge on an existing invoice."
+ },
+ "C23-031": {
+  "label": "unclear",
+  "reason": "Greeting only; no request stated."
+ },
+ "C23-029": {
+  "label": "job_request",
+  "reason": "Requests maintenance tune-ups for two systems."
+ },
+ "C23-027": {
+  "label": "not_a_lead",
+  "reason": "Parts supplier offering to restock filters or coils."
+ },
+ "C23-030": {
+  "label": "job_request",
+  "reason": "Requests urgent service for a leaking water heater."
+ },
+ "C23-033": {
+  "label": "job_request",
+  "reason": "Requests service this week for a rental without heat."
+ },
+ "C23-028": {
+  "label": "status_question",
+  "reason": "Wants to confirm an existing Friday appointment."
+ }
+}

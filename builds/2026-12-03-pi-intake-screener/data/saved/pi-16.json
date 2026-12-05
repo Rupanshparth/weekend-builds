@@ -1,0 +1,15 @@
+{
+ "case_type": "slip_fall",
+ "date_kind": "exact",
+ "incident_date": "2025-06-02",
+ "injured": "yes",
+ "treatment": "yes",
+ "represented": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "June 2 2025",
+  "Fractured my wrist",
+  "had a cast for 8 weeks"
+ ]
+}
