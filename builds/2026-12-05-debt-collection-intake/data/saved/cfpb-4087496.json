@@ -1,0 +1,21 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "threat_legal_action"
+ ],
+ "disputes": [
+  "bankruptcy_discharged",
+  "too_old",
+  "wrong_amount"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "doubled the amount of the original debt, from {$6500.00} to now almost {$12000.00}",
+  "the debt wasn't dischargeable in my Chapter XXXX bankruptcy I filed in XXXX, despite the debt being classified as university/institutional debt",
+  "I will be sued and they will take my tax refunds and garnish my wages",
+  "The statute of limitations has since passed for this debt"
+ ]
+}

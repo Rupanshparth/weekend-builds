@@ -1,0 +1,17 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "bankruptcy_discharged"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "yes",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "[company] is holding onto a debt that was discharged in bankruptcy.",
+  "it even shows on my credit report where it was discharged in bankruptcy."
+ ]
+}

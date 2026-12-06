@@ -1,0 +1,21 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "repeated_calls",
+  "no_validation_or_notice",
+  "credit_reporting"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "My consumer transaction report has been tarnished due to [company].",
+  "I have been called multiple times",
+  "I have not ever signed a contract with XXXX XXXX XXXX",
+  "I was not given the opportunity to validate this debt"
+ ]
+}

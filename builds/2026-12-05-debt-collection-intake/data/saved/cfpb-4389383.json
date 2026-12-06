@@ -1,0 +1,22 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "repeated_calls",
+  "contact_after_stop",
+  "third_party_contact",
+  "threat_legal_action"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "call at all times of day",
+  "They call my employer, distant family members",
+  "The lie and say they have legal documents, because I do not have any collectible debt that I owe them.",
+  "I have repeatedly asked them to stop calling and sent a letter demanding that they cease calling, but it doesn't end."
+ ]
+}

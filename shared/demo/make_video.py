@@ -157,14 +157,14 @@ def main(spec_path):
     run(["ffmpeg", "-y", *inputs, "-filter_complex", chain, "-map", f"[{last}]", "-c:v", "libx264",
          "-pix_fmt", "yuv420p", "-r", str(FPS), str(foot)])
 
-    for kind, secs in (("results", 4), ("breaks", 4), ("end", 3)):
+    for kind, secs in (("results", 5), ("breaks", 5), ("end", 3)):
         card(kind, s, tmp / f"{kind}.png")
 
     def still(png, secs, out):
         run(["ffmpeg", "-y", "-loop", "1", "-t", str(secs), "-i", str(png), "-vf", f"fps={FPS},format=yuv420p",
              "-c:v", "libx264", str(out)])
     parts = [foot]
-    for i, (kind, secs) in enumerate((("results", 4), ("breaks", 4), ("end", 3)), 1):
+    for i, (kind, secs) in enumerate((("results", 5), ("breaks", 5), ("end", 3)), 1):
         still(tmp / f"{kind}.png", secs, tmp / f"p{i}.mp4")
         parts.append(tmp / f"p{i}.mp4")
     lst = tmp / "list.txt"

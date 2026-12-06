@@ -1,0 +1,16 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [],
+ "disputes": [
+  "identity_theft",
+  "wrong_amount"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "thieves stole my card, made fraudulent payments",
+  "Card amounts should have been reduced long before canceled, charged off, and then sold to a debt collector."
+ ]
+}

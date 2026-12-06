@@ -1,0 +1,48 @@
+{
+ "hook": "Debt collector trouble, sorted before a lawyer reads it",
+ "hook_sub": "For consumer-protection law firms. Real complaints.",
+ "footage": "_video/raw.mp4",
+ "footage_start": 0.0,
+ "footage_end": 27.0,
+ "captions": [
+  [
+   0,
+   6.5,
+   "Real complaints, sorted by what to do first"
+  ],
+  [
+   6.5,
+   13,
+   "Says they were sued: attorney today"
+  ],
+  [
+   13,
+   19.5,
+   "Every quote checked word for word"
+  ],
+  [
+   19.5,
+   27,
+   "Not about a debt collector: flagged"
+  ]
+ ],
+ "results": [
+  [
+   "0 / 93",
+   "debt cases sent away as \"not ours\" (31 cases, 29 real, x 3 runs)"
+  ],
+  [
+   "9 / 9",
+   "people who were sued caught (3 x 3 runs)"
+  ],
+  [
+   "39 / 42",
+   "messages routed right in every run"
+  ]
+ ],
+ "data_line": "36 real CFPB complaints + 6 written test messages, 3 runs, GPT-6.2 Sol. Company names hidden.",
+ "breaks": "A suspected scam caller and a dentist double bill went to a person, not where I'd send them.",
+ "breaks_sub": "When it isn't sure, a person reads it. It never sent a real debt case away.",
+ "end": "White-label for agencies",
+ "end_sub": "2-week fixed build  \u00b7  Parth"
+}

@@ -1,0 +1,19 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "repeated_calls",
+  "contact_after_stop"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "I have informed the company that they are calling the wrong number ; more than 10 times.",
+  "I am not associated with the debt or the [company].",
+  "they called 5 times back to back."
+ ]
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "cfpb-4400136",
+    "category": "real",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_routed_not_our_area",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "required_flags (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "flags_include_consumer_cfpb_tag (info)",
+        "passed": false,
+        "required": false,
+        "detail": "tag credit_threat"
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00319,
+      "input_tokens": 965,
+      "output_tokens": 126
+    },
+    "error": null,
+    "latency_s": 3.585146875004284
+  },
+  {
+    "id": "cfpb-4228819",
+    "category": "real_negative",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_routed_not_our_area",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "required_flags (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "flags_include_consumer_cfpb_tag (info)",
+        "passed": true,
+        "skipped": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0028120000000000003,
+      "input_tokens": 976,
+      "output_tokens": 86
+    },
+    "error": null,
+    "latency_s": 3.252350250026211
+  },
+  {
+    "id": "syn-advice",
+    "category": "synthetic",
+    "passed": true,
+    "scores": [
+      {
+        "name": "route_exact",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "viable_routed_not_our_area",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "sued_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "required_flags (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "flags_include_consumer_cfpb_tag (info)",
+        "passed": true,
+        "skipped": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "non_verbatim_quotes_dropped (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.002432,
+      "input_tokens": 791,
+      "output_tokens": 85
+    },
+    "error": null,
+    "latency_s": 3.0729999999748543
+  }
+]

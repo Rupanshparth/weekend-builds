@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "repeated_calls",
+  "contact_after_stop",
+  "third_party_contact"
+ ],
+ "disputes": [],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "es",
+ "quotes": [
+  "Una agencia de cobro me llama al trabajo todos los días.",
+  "Les dije que dejaran de llamar y siguen llamando.",
+  "Mi jefe ya contestó dos veces."
+ ]
+}

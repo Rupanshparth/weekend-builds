@@ -1,0 +1,16 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "no_validation_or_notice",
+  "credit_reporting"
+ ],
+ "disputes": [],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "has reported an erroneous collection to my credit report",
+  "NO signed contract or proof of previous notice of collection at all"
+ ]
+}

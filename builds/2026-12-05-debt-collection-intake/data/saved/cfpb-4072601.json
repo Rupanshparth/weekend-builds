@@ -1,0 +1,16 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "wrong_amount"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "On my credit report this company is reporting an inaccurate account date and account balance as of XX/XX/XXXX, when this account was charged off in XXXX."
+ ]
+}

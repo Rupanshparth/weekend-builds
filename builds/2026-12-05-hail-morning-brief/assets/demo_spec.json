@@ -1,0 +1,48 @@
+{
+ "hook": "Where did yesterday's hail hit hard enough to matter?",
+ "hook_sub": "A 7 am brief for roofers. Real storm reports.",
+ "footage": "_video/raw.mp4",
+ "footage_start": 0.0,
+ "footage_end": 23.0,
+ "captions": [
+  [
+   0,
+   6,
+   "103 hail reports, sorted by county"
+  ],
+  [
+   6,
+   12.5,
+   "Damage named in the report shows up"
+  ],
+  [
+   12.5,
+   17.5,
+   "One unconfirmed report? Check first"
+  ],
+  [
+   17.5,
+   23,
+   "Plain rules decide, not the AI"
+  ]
+ ],
+ "results": [
+  [
+   "0 / 120",
+   "damage made up (40 real reports x 3 runs)"
+  ],
+  [
+   "30 / 30",
+   "damage mentions caught"
+  ],
+  [
+   "37 / 40",
+   "reports read fully right, every run"
+  ]
+ ],
+ "data_line": "40 real NOAA hail reports, 3 runs + 2 full storm days, GPT-6.2 Sol. Not checked against roof claims.",
+ "breaks": "It can't tell you a roof was hit. No public data says which hail led to claims.",
+ "breaks_sub": "So it ranks and flags. One unbacked report says \"check first\", and a person decides.",
+ "end": "White-label for agencies",
+ "end_sub": "2-week fixed build  \u00b7  Parth"
+}

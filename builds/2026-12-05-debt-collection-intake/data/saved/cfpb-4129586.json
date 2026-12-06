@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "wrong_amount"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "Trying to collect {$650.00} that is not valid.",
+  "a refund was issued but never applied to clear balance.",
+  "made a report to credit bureaus which has had a negative effect on my credit."
+ ]
+}

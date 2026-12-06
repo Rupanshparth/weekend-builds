@@ -1,0 +1,19 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "identity_theft",
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "I was a victim of identify theft.",
+  "I had been notified of an account opened in my name.",
+  "the collection agency has reported this delinquent amount to the credit bureau."
+ ]
+}

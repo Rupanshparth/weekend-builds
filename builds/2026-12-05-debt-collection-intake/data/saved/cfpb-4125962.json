@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "threat_legal_action"
+ ],
+ "disputes": [
+  "too_old"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "he told me there was a law suit against me from [company]",
+  "an older account from 2008",
+  "they told me they have not sold this account to any collections company"
+ ]
+}

@@ -4,6 +4,8 @@ builds/*
 !builds/2026-12-03-lead-leak-audit/
 !builds/2026-12-03-pi-intake-screener/
 !builds/2026-12-03-nameplate-to-quote/
+!builds/2026-12-05-debt-collection-intake/
+!builds/2026-12-05-hail-morning-brief/
 
 # Post / content files (kept out of the public repo)
 MODEL_NOTES.md

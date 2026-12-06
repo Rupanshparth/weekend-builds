@@ -1,0 +1,17 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "too_old"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "This account is older than 7 years and past the statute, I want it removed.",
+  "Payment Status : Collection/Chargeoff Collection/Chargeoff"
+ ]
+}

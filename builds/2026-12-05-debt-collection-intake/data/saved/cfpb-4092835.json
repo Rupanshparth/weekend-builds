@@ -1,0 +1,19 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "bankruptcy_discharged",
+  "too_old"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "THIS DEBT WAS INCLUDED IN A CHAPETER XXXX CONVERTED TO A CHAPTER XXXX BACK IN 2010.",
+  "AN ACCOUNT OVER 7 YEARS OLD",
+  "I DEMAND THAT THIS ACCOUNT BE REMOVED FROM MY CREDIT REPORT"
+ ]
+}

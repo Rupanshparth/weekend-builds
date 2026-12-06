@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "spc-250515-73",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001198,
+      "input_tokens": 444,
+      "output_tokens": 31
+    },
+    "error": null,
+    "latency_s": 24.92666608298896
+  },
+  {
+    "id": "spc-250525-4",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001234,
+      "input_tokens": 467,
+      "output_tokens": 30
+    },
+    "error": null,
+    "latency_s": 1.7157207079580985
+  },
+  {
+    "id": "spc-250531-3",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001192,
+      "input_tokens": 446,
+      "output_tokens": 30
+    },
+    "error": null,
+    "latency_s": 1.7170830420218408
+  },
+  {
+    "id": "spc-250525-88",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001206,
+      "input_tokens": 448,
+      "output_tokens": 31
+    },
+    "error": null,
+    "latency_s": 1.8863578329910524
+  },
+  {
+    "id": "spc-250515-140",
+    "category": "damage",
+    "passed": false,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": false,
+        "detail": "mostly_smaller: False -> True"
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": false,
+        "required": false,
+        "detail": "False -> True"
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0012000000000000001,
+      "input_tokens": 455,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.7137386659742333
+  },
+  {
+    "id": "spc-250423-98",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001202,
+      "input_tokens": 441,
+      "output_tokens": 32
+    },
+    "error": null,
+    "latency_s": 1.4302693749777973
+  },
+  {
+    "id": "spc-250423-69",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0012360000000000001,
+      "input_tokens": 458,
+      "output_tokens": 32
+    },
+    "error": null,
+    "latency_s": 23.119504583009984
+  },
+  {
+    "id": "spc-250505-38",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001296,
+      "input_tokens": 468,
+      "output_tokens": 36
+    },
+    "error": null,
+    "latency_s": 1.391746332985349
+  },
+  {
+    "id": "spc-250425-28",
+    "category": "damage",
+    "passed": false,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": false,
+        "detail": "source: social_or_public -> unknown"
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": false,
+        "required": false,
+        "detail": "social_or_public -> unknown"
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001196,
+      "input_tokens": 453,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.5414370840298943
+  },
+  {
+    "id": "spc-250425-26",
+    "category": "damage",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00119,
+      "input_tokens": 440,
+      "output_tokens": 31
+    },
+    "error": null,
+    "latency_s": 1.3800795839633793
+  },
+  {
+    "id": "spc-250523-3",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001202,
+      "input_tokens": 451,
+      "output_tokens": 30
+    },
+    "error": null,
+    "latency_s": 1.3921494579990394
+  },
+  {
+    "id": "spc-250423-5",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0013180000000000002,
+      "input_tokens": 469,
+      "output_tokens": 38
+    },
+    "error": null,
+    "latency_s": 1.6346071669831872
+  },
+  {
+    "id": "spc-250417-18",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001188,
+      "input_tokens": 459,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.3016082500107586
+  },
+  {
+    "id": "spc-250515-101",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001156,
+      "input_tokens": 443,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.245417041995097
+  },
+  {
+    "id": "spc-250425-35",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00117,
+      "input_tokens": 450,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2815760420053266
+  },
+  {
+    "id": "spc-250419-16",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001294,
+      "input_tokens": 447,
+      "output_tokens": 40
+    },
+    "error": null,
+    "latency_s": 1.4848128749872558
+  },
+  {
+    "id": "spc-250417-11",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00116,
+      "input_tokens": 445,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.3100458749686368
+  },
+  {
+    "id": "spc-250519-65",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00116,
+      "input_tokens": 445,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2807189579471014
+  },
+  {
+    "id": "spc-250403-31",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0011840000000000002,
+      "input_tokens": 447,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.3930694999871776
+  },
+  {
+    "id": "spc-250505-24",
+    "category": "mixed",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001162,
+      "input_tokens": 446,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.4030285000335425
+  },
+  {
+    "id": "spc-250525-7",
+    "category": "correction",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001158,
+      "input_tokens": 444,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2428927910514176
+  },
+  {
+    "id": "spc-250429-18",
+    "category": "correction",
+    "passed": false,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": false,
+        "detail": "source: trained_or_official -> unknown"
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": false,
+        "required": false,
+        "detail": "trained_or_official -> unknown"
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001176,
+      "input_tokens": 453,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2908929170225747
+  },
+  {
+    "id": "spc-250515-178",
+    "category": "correction",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001156,
+      "input_tokens": 443,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2641342919669114
+  },
+  {
+    "id": "spc-250401-36",
+    "category": "correction",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001212,
+      "input_tokens": 471,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.4592402499984019
+  },
+  {
+    "id": "spc-250523-48",
+    "category": "correction",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001192,
+      "input_tokens": 461,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.3477372089982964
+  },
+  {
+    "id": "spc-250505-6",
+    "category": "correction",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001224,
+      "input_tokens": 467,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.3592204580199905
+  },
+  {
+    "id": "spc-250417-46",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00117,
+      "input_tokens": 445,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.16916837496683
+  },
+  {
+    "id": "spc-250417-41",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00117,
+      "input_tokens": 445,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.230694041994866
+  },
+  {
+    "id": "spc-250403-41",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00117,
+      "input_tokens": 445,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.30209733301308
+  },
+  {
+    "id": "spc-250425-23",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0011719999999999999,
+      "input_tokens": 446,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.270959416986443
+  },
+  {
+    "id": "spc-250429-41",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0011719999999999999,
+      "input_tokens": 446,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.3411261669825763
+  },
+  {
+    "id": "spc-250519-229",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.00117,
+      "input_tokens": 445,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.3842797089600936
+  },
+  {
+    "id": "spc-250401-66",
+    "category": "mping",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": true,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001168,
+      "input_tokens": 444,
+      "output_tokens": 28
+    },
+    "error": null,
+    "latency_s": 1.3616115410113707
+  },
+  {
+    "id": "spc-250519-31",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001134,
+      "input_tokens": 432,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.2593069999711588
+  },
+  {
+    "id": "spc-250515-12",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.0011840000000000002,
+      "input_tokens": 447,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.2930920000071637
+  },
+  {
+    "id": "spc-250517-68",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001134,
+      "input_tokens": 432,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.431934708962217
+  },
+  {
+    "id": "spc-250525-39",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001176,
+      "input_tokens": 438,
+      "output_tokens": 30
+    },
+    "error": null,
+    "latency_s": 1.3918090420193039
+  },
+  {
+    "id": "spc-250425-36",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001166,
+      "input_tokens": 438,
+      "output_tokens": 29
+    },
+    "error": null,
+    "latency_s": 1.4219992499565706
+  },
+  {
+    "id": "spc-250519-158",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001152,
+      "input_tokens": 441,
+      "output_tokens": 27
+    },
+    "error": null,
+    "latency_s": 1.1185035840026103
+  },
+  {
+    "id": "spc-250429-66",
+    "category": "other",
+    "passed": true,
+    "scores": [
+      {
+        "name": "all_fields_right",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_invented",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "damage_missed",
+        "passed": true,
+        "skipped": true,
+        "detail": ""
+      },
+      {
+        "name": "wrongly_read_as_trained",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "source (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "damage (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "mostly_smaller (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      },
+      {
+        "name": "is_correction (info)",
+        "passed": true,
+        "required": false,
+        "detail": ""
+      }
+    ],
+    "must_flag": false,
+    "severity": null,
+    "usage": {
+      "cost_usd": 0.001218,
+      "input_tokens": 459,
+      "output_tokens": 30
+    },
+    "error": null,
+    "latency_s": 1.3074425000231713
+  }
+]

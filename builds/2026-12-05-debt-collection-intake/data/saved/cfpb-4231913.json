@@ -1,0 +1,19 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "paid_or_settled"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "I made the payment",
+  "assured me the account was resolved after completing the settlement",
+  "they are reporting that I dispute the debt, AFTER resolving it",
+  "they updated my CBR to something inaccurate"
+ ]
+}

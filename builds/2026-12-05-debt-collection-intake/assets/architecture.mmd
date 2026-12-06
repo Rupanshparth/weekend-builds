@@ -1,0 +1,8 @@
+flowchart LR
+  A[Message from a person dealing<br/>with a debt collector] --> B[gpt-6.2-sol extracts facts only<br/>conduct, disputes, sued, lawyer, quotes<br/>no free text]
+  B --> C[Code: quote guard<br/>drops any quote not in the message]
+  B --> D[Code: firm rules, first match wins<br/>minor > has lawyer > sued > collector + facts > not about a collector > unclear]
+  D --> E1[Attorney today]
+  D --> E2[Attorney review]
+  D --> E3[Needs a person]
+  D --> E4[Not our area, staff confirms]

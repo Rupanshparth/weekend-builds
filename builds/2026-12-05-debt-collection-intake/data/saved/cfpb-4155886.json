@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "identity_theft"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "fraudulently opened using my personal information",
+  "[company] is reporting the account as a charged off account",
+  "the debt has been sold to XXXX XXXX collection agency"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "threat_legal_action"
+ ],
+ "disputes": [
+  "not_mine",
+  "paid_or_settled"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "They advised it was about to be sent to litigation",
+  "I said I don't know what this is and if it was an account of mine I am sure it was paid because I have worked to clear my credit."
+ ]
+}

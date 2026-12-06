@@ -1,0 +1,19 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "no_validation_or_notice",
+  "credit_reporting"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "You sent me a bill and that is it.",
+  "stop updating my credit reports every month with XXXX.",
+  "Because I have not been to any emergency room."
+ ]
+}

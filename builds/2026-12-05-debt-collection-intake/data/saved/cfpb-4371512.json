@@ -1,0 +1,21 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "third_party_contact",
+  "threat_legal_action",
+  "impersonation_or_scam"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "or I would be sued or get my license suspended.",
+  "My mom also stated that they called my brother.",
+  "they implied they were an insurance company or attorney.",
+  "I wasn't even in XXXX on the date of this accident"
+ ]
+}

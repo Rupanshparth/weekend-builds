@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "credit_reporting"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "unknown",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "[company] placed a {$360.00} collection default on my account on behalf of XXXX XXXX.",
+  "I have never done business with XXXX and never had an account with them.",
+  "The email address they referenced for this debt, is not mine."
+ ]
+}

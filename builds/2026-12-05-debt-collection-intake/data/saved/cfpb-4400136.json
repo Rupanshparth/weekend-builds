@@ -1,0 +1,18 @@
+{
+ "about_debt_collection": "yes",
+ "conduct": [
+  "no_validation_or_notice"
+ ],
+ "disputes": [
+  "not_mine"
+ ],
+ "sued": "yes",
+ "has_lawyer": "unknown",
+ "minor": false,
+ "language": "en",
+ "quotes": [
+  "just got served",
+  "They say they sent statements but I never received any.",
+  "I never took this line of credit out with them."
+ ]
+}

@@ -1,0 +1,7 @@
+flowchart LR
+  A[NOAA SPC daily hail CSV<br/>time, size, county, comment] --> B[gpt-6.2-sol reads each comment<br/>source, damage, mostly smaller, correction<br/>no free text]
+  A --> C[Code: group by county<br/>corrections not counted twice]
+  B --> C
+  C --> D[Code rules: confirmed = trained source,<br/>or 2+ known sources, or 30+ min apart]
+  D --> E1[Worth a look]
+  D --> E2[Check first + flags]
