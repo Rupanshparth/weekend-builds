@@ -102,12 +102,12 @@ def hook_png(s, out):
 
 
 def check_numbers(s, base):
-    """Every number on screen must appear in one of the build's eval reports."""
+    """Every number on screen must appear in the eval reports or LEARNINGS.md (incl. its Problem evidence section)."""
     import re
     reports = " ".join(p.read_text() for p in (base.parent / "eval").glob("report*.md"))
     reports += " " + (base.parent / "LEARNINGS.md").read_text() if (base.parent / "LEARNINGS.md").exists() else ""
     flat = re.sub(r"\s+", "", reports)
-    texts = [s["hook"], *(n for n, _ in s["results"]), s.get("data_line", ""), s.get("breaks", ""),
+    texts = [s["hook"], s.get("hook_sub", ""), *(n for n, _ in s["results"]), s.get("data_line", ""), s.get("breaks", ""),
              *(c[2] for c in s.get("captions", []))]
     missing = []
     for t in texts:

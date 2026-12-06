@@ -1,6 +1,6 @@
 {
- "hook": "Where did yesterday's hail hit hard enough to matter?",
- "hook_sub": "A 7 am brief for roofers. Real storm reports.",
+ "hook": "Hail: up to 80% of storm claims",
+ "hook_sub": "Which towns got hit? A 7 am brief for roofers",
  "footage": "_video/raw.mp4",
  "footage_start": 0.0,
  "footage_end": 23.0,

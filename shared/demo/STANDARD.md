@@ -12,7 +12,7 @@ well it did, where it breaks, who to call.
 ## Structure (fixed order)
 | Part | Length | Content |
 |---|---|---|
-| 1+2. Footage with hook | 22-28 s | Hook banner over the first 3.5 s of moving footage (no static first frame): the business outcome in one line, plus who it's for. |
+| 1+2. Footage with hook | 22-28 s | Hook banner over the first 3.5 s of moving footage (no static first frame): whose problem it is, in plain words (question or sourced number), plus a sub line with the trusted problem number or who it is for. Numbers must be in LEARNINGS.md "Problem evidence" or the eval report (make_video checks hook and sub). |
 | | | The app doing the thing, real data where possible. Cropped to what matters, no browser chrome. 2-4 captions in a bar at the bottom, each on screen at least 5 s, max 8 words, footage slowed so a first-time viewer can follow (one action per caption), 44 px+ text, plain English. Record at a narrow near-portrait viewport (760x900 CSS px, device scale 3) so text is phone-readable so it isn't tiny in 4:5. |
 | 3. Result card | 5 s | Max 3 numbers, each with a 4-6 word label. One line on data ("30 real public photos" / "synthetic"). |
 | 4. Where it breaks | 5 s | The failure in one sentence and what the system does about it. This is the trust signal. |
